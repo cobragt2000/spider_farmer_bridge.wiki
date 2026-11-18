@@ -60,7 +60,7 @@ Most problems at setup are traffic-routing, so if entities don't appear, start w
   modes.
 - **S-Station** — single-outlet metered plug.
 - **SE-series grow lights** — standalone light controllers (Manual / Automatic / Linked).
-- **3-in-1 soil probes** — moisture, temperature, and EC (up to several per controller).
+- **3-in-1 soil probes** — moisture, temperature, and EC (up to 6 pro sensors OR 1 std sensor per controller - cannot mix)
 
 See **[[Firmware compatibility]]** for the versions this has been verified against, and
 **[[Supported lights]]** for the fixtures the PPFD visualizer knows.
