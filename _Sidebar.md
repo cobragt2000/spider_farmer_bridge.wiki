@@ -1,27 +1,35 @@
-### Spider Farmer Bridge
+<div align="center">
 
-**[[Home]]**
+### 🌿 Spider Farmer Bridge
 
-**Getting started**
-- [[Installation]]
-- [[Connecting the devices]]
-- [[Configuration]]
-- [[Troubleshooting]]
+[![Home](https://img.shields.io/badge/🏠_Home-2ea44f?style=for-the-badge)](Home)
 
-**Using it**
-- [[Dashboard card]]
-- [[AI Climate]]
-- [[Alerts blueprint]]
-- [[Time-lapse]]
-- [[PPFD visualizer]]
+**🚀 Getting Started**
+- [Installation](Installation)
+- [Connecting the devices](Connecting%20the%20devices)
+- [Configuration](Configuration)
+- [Troubleshooting](Troubleshooting)
 
-**Reference**
-- [[Entity ID scheme]]
-- [[Firmware compatibility]]
-- [[Supported lights]]
-- [[FAQ]]
+**🖥️ Using It**
+- [Dashboard card](Dashboard%20Card)
+- [AI Climate](AI%20Climate)
+- [SE-series light card](SE-series%20Light%20Card)
+- [Alerts blueprint](Alerts%20Blueprint)
+- [Time-lapse](Time-lapse)
+- [PPFD visualizer](PPFD%20Visualizer)
+
+**📚 Reference**
+- [Entity ID scheme](Entity%20ID%20scheme)
+- [Firmware compatibility](Firmware%20Compatibility)
+- [Supported lights](Supported%20Lights)
+- [FAQ](FAQ)
+
+**📋 Development**
+- [Features & Backlog](Features%20%26%20Backlog)
 
 ---
-[Releases](https://github.com/cobragt2000/spider_farmer_bridge/releases) ·
-[Issues](https://github.com/cobragt2000/spider_farmer_bridge/issues) ·
-[Discord](https://discord.gg/YZCcdwXTCp)
+[![Releases](https://img.shields.io/badge/🏷️_Releases-6e4b8e?style=for-the-badge)](https://github.com/cobragt2000/spider_farmer_bridge/releases)
+[![Issues](https://img.shields.io/badge/🐞_Issues-cf222e?style=for-the-badge)](https://github.com/cobragt2000/spider_farmer_bridge/issues)
+[![Discord](https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge)](https://discord.gg/YZCcdwXTCp)
+
+</div>

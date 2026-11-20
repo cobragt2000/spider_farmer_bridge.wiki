@@ -1,0 +1,85 @@
+<div align="center">
+
+# 🖥️ Dashboard Card
+
+**The main tent card — Overview, Environment, Outlets, Calibration, Alerts, Log, plus PPFD + AI Climate tabs.**
+
+[![Home](https://img.shields.io/badge/🏠_Home-2ea44f?style=for-the-badge)](Home)
+[![Configuration](https://img.shields.io/badge/⚙️_Config-0969da?style=for-the-badge)](Configuration)
+[![AI Climate](https://img.shields.io/badge/🤖_AI-8250df?style=for-the-badge)](AI%20Climate)
+[![PPFD visualizer](https://img.shields.io/badge/📊_PPFD-cf222e?style=for-the-badge)](PPFD%20Visualizer)
+
+---
+</div>
+
+> [!TIP]
+> **Quick Summary:** The integration ships **five bundled Lovelace cards** that install and auto-register automatically — no Marketplace install and no manual Lovelace resource entry. The served URLs carry the integration version, so browsers refetch the cards on each release automatically.
+
+---
+
+## Five bundled cards
+
+| Card | Description |
+|---|---|
+| **`custom:spider-farmer-card`** | The main tent card (below) |
+| **`custom:spider-light-card`** | A control card for an SE-series light |
+| **`custom:spider-timelapse-card`** | Turns any `camera.*` into a grow time-lapse with an optional live/burned env overlay and MP4 export |
+| **`custom:ppfd-3d-card`** | A 3D PPFD visualizer for the full Spider Farmer grow-light lineup, with plant placement and meter calibration |
+| **`custom:spider-ai-card`** | The **AI Climate Stats** card: the adaptive-climate learning view. Opt-in; observe-only |
+
+---
+
+## Main card tabs
+
+The main card (`custom:spider-farmer-card`) is a single tabbed card:
+
+| Tab | Description |
+|---|---|
+| **Overview** | Environment parameter tiles (Air Temp, Humidity, VPD, CO2, PPFD, Soil Temp/Moisture/EC) plus light / fan / blower / climate controls. The Soil Temp / Moisture / EC tiles are the panel-wide averages — click one to expand a per-probe breakdown of that reading. |
+| **Environment** | Day/night targets and dead zones for Temp, Humidity, and CO2, plus the day-cycle start/stop times. |
+| **Outlets** | Per-outlet mode configuration for the strips nested under this panel. An outlet in **Time Slot** mode gets a full multi-slot, weekday-aware schedule editor (add/remove up to 12 slots, per-day picker, start/stop times). |
+| **Calibration** | Editable sensor calibration mirroring the SF app: air offsets (Air Temp, Humidity, PPFD, CO2) and per-probe soil offsets (Temp, Moisture, EC) plus a substrate-type picker on Pro probes. Editing a value writes it straight back to the controller. |
+| **Alerts** | Editable alarm thresholds, mirroring the app's Alarm Settings: Climate (Air Temp, Humidity, VPD, CO2, PPFD), Substrate (Soil Temp, WC, Soil EC), and Other Device flags. Each has an enable toggle and Max/Min limits; edits are staged and written together with Save. |
+| **Log** | The app's Notification screen: decoded alarm history with raised (red) / restored (green) markers, Device and Type filters, and a date picker that defaults to the current day. Shows that day's entries, newest first (capped at ten rows, scroll for the rest). Appears once the controller's Alarms sensor has data. |
+
+On the device tiles, mode-dependent settings (schedules, cycles, speeds) are staged as you edit and committed as one atomic write when you press **Save** — under the hood the card calls the `sf.apply_bundle` service.
+
+---
+
+## Setup
+
+Add it to a dashboard once installed:
+
+```yaml
+type: custom:spider-farmer-card
+panel: dp1                   # the display panel's slot (sf_dp1_*)
+outlets: [dp1, ac5, ac10]    # slots whose outlet modes to show on the Outlets tab (optional)
+title: Grow Tent             # optional
+default_tab: overview        # optional: "overview" (default), "environment", "outlets", "calibration", "alerts", or "log"
+```
+
+Entities render only when they exist, so partial setups display cleanly: each of the Environment, Outlets, and Calibration tabs appears only when that panel actually has the matching entities. The card element is loaded globally by the integration, but has no effect until you add it to a dashboard.
+
+---
+
+## Overview features
+
+The Overview flags problems at a glance: readings colour against their alarm limits (**red above max, blue below min**), an offline soil probe and the **All Soil Stats** tile turn red, and a climate fault shows on its tile (**TANK EMPTY** / **TANK FULL** / heater alarm). Tile-tint or value-text highlighting, a header **online + Wi-Fi signal** badge, per-parameter targets, and trend arrows are all toggles in the **Settings** tab — the Overview shot above has them all on. When a panel has two or more soil probes, the Soil tiles and All Soil Stats tile expand to a per-probe table.
+
+Power strips add outlet-focused perks: a **quick-toggle row** for fast on/off, a **Copy to…** button that clones one outlet's mode + config to others across any strip, and an **Outlets Log** tab with a 24h/7d on-off timeline per outlet.
+
+---
+
+## Settings
+
+The **Settings** tab groups every option into alphabetized, collapsible sections — all saved to the controller so they follow you across your devices and survive upgrades.
+
+---
+
+<div align="center">
+
+---
+
+**[← Configuration](Configuration)** · **[AI Climate →](AI%20Climate)** · **[SE-series light card →](SE-series%20Light%20Card)** · **[← Home](Home)**
+
+</div>
