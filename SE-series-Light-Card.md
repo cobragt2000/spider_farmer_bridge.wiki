@@ -13,7 +13,7 @@
 </div>
 
 > [!TIP]
-> **Quick Summary:** `custom:spider-light-card` mirrors the SF app's light screen for an SE-series light: a circular brightness dial with an on/off toggle, a brightness slider, a Manual / Automatic mode selector, and — in Automatic — a full multi-period, weekday-aware **schedule editor**.
+> **Quick Summary:** `custom:spider-light-card` mirrors the SF app's light screen for an SE-series light: a circular brightness dial with an on/off toggle, a brightness slider, a Manual / Automatic / Linked (controlled) mode selector, and — in Automatic — a full multi-period, weekday-aware **schedule editor**.
 
 ---
 
