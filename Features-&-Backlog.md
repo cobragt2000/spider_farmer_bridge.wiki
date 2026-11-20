@@ -49,7 +49,7 @@
 > **Alerts/Alarms:** All 27 devTypes and 6 alarmTypes mapped (incl. alarmType 6 = light over-temp). Threshold metrics, soil probes, water/offline flags — all decoded. Nothing to add.
 
 > [!NOTE]
-> **Log audit sweep:** 2.4 GB logs, Oct 11 → Nov 10, v3.19.344→409. All distinct alarmType/devType, message methods, and wire-level fields reviewed. NO feature gaps found.
+> **Log audit sweep:** All distinct alarmType/devType, message methods, and wire-level fields reviewed. All current features accounted for.
 
 ---
 
