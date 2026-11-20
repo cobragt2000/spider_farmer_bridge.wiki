@@ -13,7 +13,7 @@
 </div>
 
 > [!TIP]
-> **Quick Summary:** `custom:spider-ai-card` is the dashboard view for the integration's **adaptive-climate learning**. Learning is opt-in (Settings → *Adaptive climate (AI)*) and **observe-only** — it never switches anything; it watches your sensors and each device's on/off to learn how the room responds. Add the card and pick the panel in its **visual editor** (no YAML).
+> **Quick Summary:** `custom:spider-ai-card` is the dashboard view for the integration's **adaptive-climate learning**. Learning is opt-in (Settings → *Adaptive climate (AI)*) and **observe-only** — it never switches anything; it watches your sensors and each device's on/off to learn how the room responds.
 
 ---
 
