@@ -33,7 +33,7 @@
 | Feature | Status | Notes |
 |---|---|---|
 | **Adaptive (AI) climate control** | 🔵 Backlogged | Numeric learned controller runs the loop; local LLM (Ollama) is optional advisor. Phases P0–P4. Full spec in [[AI Climate]]. |
-| **Saved learning profiles / model library** | 🔵 Backlogged | Save/load captured datasets as named archives. Re-import to warm-start new grows. Must match device set. |
+| **Saved learning profiles / model library** | ✅ Shipped | Save, load and delete named learning profiles via the `sf.ai_save_profile` / `sf.ai_load_profile` / `sf.ai_delete_profile` services; datasets live in a durable per-panel store. Re-import to warm-start a new grow with the same device set. |
 
 ### 🔌 Cloud & Entity Management
 
@@ -78,11 +78,11 @@
 
 | Bug | Status | Notes |
 |---|---|---|
-| **set_outlet_schedule rejects bare switch entity** | 🔵 Backlogged | Regex `^ggs_([0-9a-f]+)_outlet_(\d+)_` requires trailing `_`. Fix: loosen to `_outlet_(\d+)(?:_|$)`. |
+| **set_outlet_schedule rejects bare switch entity** | ✅ Fixed | Regex `^ggs_([0-9a-f]+)_outlet_(\d+)_` required a trailing `_`, so the bare outlet switch (uid `ggs_{mac}_outlet_{n}`) was rejected. Loosened to `_outlet_(\d+)(?:_|$)`; covered by a regression test. |
 
 ---
 
-## 📚 Shipped Cards (from README)
+## 📚 Shipped Cards
 
 The integration ships **five bundled Lovelace cards**:
 
@@ -96,7 +96,7 @@ The integration ships **five bundled Lovelace cards**:
 
 ---
 
-## 🚿 Shipped Blueprints (from README)
+## 🚿 Shipped Blueprints
 
 Two ready-made automation blueprints install themselves on startup — the integration copies them into `config/blueprints/automation/spider_farmer/` (never clobbering your edits):
 
@@ -107,7 +107,7 @@ Two ready-made automation blueprints install themselves on startup — the integ
 
 ---
 
-## 💡 Supported Lights (from README)
+## 💡 Supported Lights
 
 The PPFD 3D visualizer covers the **full current Spider Farmer grow-light lineup** — 22 fixtures:
 
