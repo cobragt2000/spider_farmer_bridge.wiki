@@ -70,7 +70,7 @@
 |---|---|---|
 | **Built-in Time-lapse tab** | ✅ Shipped (3.19.409) | Settings toggle, embedded standalone card. Phase 1 complete. |
 | **Change snapshot interval on the fly** | 🔵 Backlogged | Live picker in tab → `sf.timelapse_configure`. Needs tl_id/folder decoupling. |
-| **Day/night capture window** | 🔵 Backlogged | All / daylight-only / night-only. New backend option. |
+| **Day/night capture window** | ✅ Shipped | Capture **all** the time, **daytime only** (lights on) or **night only** (lights off), via the `capture_window` field of `sf.timelapse_configure`. Day/night follows the daytime schedule of the panel you read env from; with no panel it keeps capturing around the clock. |
 | **Video list with Download + Delete** | 🔵 Backlogged | Auto-timestamp filenames. Collapsible list under stage or in Settings. |
 | **Date-range / "last N days" export** | 🔵 Backlogged | Optional — export a slice instead of full session. |
 
