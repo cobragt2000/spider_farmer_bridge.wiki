@@ -19,7 +19,7 @@
 
 ## What it is
 
-Spider Farmer Bridge is a custom Home Assistant integration that transparently proxies each device's own TLS connection to the Spider Farmer cloud. Your devices keep working in the SF app exactly as before — but every status frame passing through becomes **live HA state**, and Home Assistant can (optionally) inject commands back. You get real entities for temperature, humidity, VPD, CO₂, PPFD, soil probes, lights, fans, blowers, the humidifier / dehumidifier / heater, power-strip outlets, and more — plus a rich dashboard card, an AI climate-learning layer, time-lapse capture, and a ready-made alerts blueprint.
+Spider Farmer Bridge is a custom Home Assistant integration that transparently proxies each device's own TLS connection to the Spider Farmer cloud. Your devices keep working in the SF app exactly as before — but every status frame passing through becomes **live HA state**, and Home Assistant can (optionally) inject commands back. You get real entities for temperature, humidity, VPD, CO₂, PPFD, soil probes, lights, fans, blowers, the humidifier / dehumidifier / heater, power-strip outlets, and more — plus a rich dashboard card, an AI climate-learning layer, time-lapse capture, a ready-made alerts blueprint, and a smart-irrigation blueprint.
 
 Because everything is local, it keeps working if the internet drops, and your data never leaves the house.
 
@@ -27,7 +27,7 @@ Because everything is local, it keeps working if the internet drops, and your da
 
 ## New here? Start here
 
-1. **[Installation](Installation)** — add the integration (HACS marketplace or manual) and restart.
+1. **[Installation](Installation)** — add the integration (via the **Marketplace**, formerly HACS, or manually) and restart.
 2. **[Connecting the devices](Connecting%20the%20devices)** — get your controllers' traffic to Home Assistant. Three paths: the **Wi-Fi Hotspot add-on** (no router config), a **router NAT redirect**, or an **OpenWrt / travel-router** redirect.
 3. **[Configuration](Configuration)** — the handful of options behind the gear icon.
 4. Drop the **[Dashboard card](Dashboard%20Card)** on a view and you're off.
@@ -60,6 +60,7 @@ See **[Firmware compatibility](Firmware%20Compatibility)** for verified versions
 | [Connecting the devices](Connecting%20the%20devices) | [AI Climate](AI%20Climate) | [Firmware compatibility](Firmware%20Compatibility) |
 | [Configuration](Configuration) | [SE-series light card](SE-series%20Light%20Card) | [Supported lights](Supported%20Lights) |
 | [Troubleshooting](Troubleshooting) | [Alerts blueprint](Alerts%20Blueprint) | [FAQ](FAQ) |
+| | [Smart Irrigation](Smart%20Irrigation) | |
 | | [Time-lapse](Time-lapse) | |
 | | [PPFD visualizer](PPFD%20Visualizer) | |
 

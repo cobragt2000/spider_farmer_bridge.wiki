@@ -13,7 +13,7 @@
 </div>
 
 > [!TIP]
-> **Quick Summary:** This page tracks all open features, design specs, and deferred items across the integration, card, and add-on. Shipped work is recorded in the [CHANGELOG](https://github.com/cobragt2000/spider_farmer_bridge/blob/main/sf/CHANGELOG.md). Items are grouped by component and tagged with status.
+> **Quick Summary:** This page tracks all open features, design specs, and deferred items across the integration, card, and add-on. Shipped work is recorded in the [CHANGELOG](https://github.com/cobragt2000/spider_farmer_bridge/blob/main/CHANGELOG.md). Items are grouped by component and tagged with status.
 
 ---
 
@@ -93,6 +93,17 @@ The integration ships **five bundled Lovelace cards**:
 | **`custom:spider-timelapse-card`** | Turns any `camera.*` into a grow time-lapse with an optional live/burned env overlay and MP4 export |
 | **`custom:ppfd-3d-card`** | A 3D PPFD visualizer for the full Spider Farmer grow-light lineup, with plant placement and meter calibration |
 | **`custom:spider-ai-card`** | The **AI Climate Stats** card: the adaptive-climate learning view. Opt-in; observe-only |
+
+---
+
+## 🚿 Shipped Blueprints (from README)
+
+Two ready-made automation blueprints install themselves on startup — the integration copies them into `config/blueprints/automation/spider_farmer/` (never clobbering your edits):
+
+| Blueprint | Status | Notes |
+|---|---|---|
+| **Spider Farmer - Grow Alerts** | ✅ Shipped | Turns the bridge's sensors into grow-room alerts, no YAML — enable a check by giving it a threshold. |
+| **Spider Farmer - Smart Irrigation** | ✅ Shipped | Waters one pot from its own soil-moisture probe. Pulse-to-target or fixed-run-time mode, watering window, tank recirc, safety stops. See [[Smart Irrigation]]. Based on peterwiki13's PR #35. |
 
 ---
 

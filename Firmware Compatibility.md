@@ -52,7 +52,6 @@ Planned related features:
 |---|---|---|
 | **Firmware version sensor + `update` entity** | 🔵 Backlogged | Installed = sys.ver; latest = newest catalogued ver; live in_progress + progress % from getOtaInfo. |
 | **Flash/rollback action** | 🔵 Backlogged | Opt-in, gated + warned. Injects `ota` command to flash any catalogued version. Real brick risk — behind allow-control + explicit confirmation. |
-| **Firmware image analysis** | ✅ Complete | ESP32/ESP-IDF/mbedTLS/bluedroid target confirmed. md5 matches OTA command. |
 
 ---
 

@@ -19,16 +19,20 @@
 
 ## Setup
 
-Add the card and pick the panel in its **visual editor** (no YAML).
+Add the card and pick the panel in its **visual editor** (no YAML). Turn learning on in **Settings → *Adaptive climate (AI)*** and, optionally, pick **which panels** learn — per-panel opt-in; leave it empty and every controller that reports humidity is learned.
 
 ---
 
-## Key features
+## What it shows
 
-- **Opt-in** — Settings → *Adaptive climate (AI)*
-- **Observe-only** — it never switches anything
-- **Watches** your sensors and each device's on/off to learn how the room responds
-- **Visual editor** — no YAML required
+- **Learning confidence** (0–100 %) — how much the model has to go on (data volume × fit quality), with a live capture read-out and the span of history learned from.
+- **Per-metric response models** for temperature, humidity and VPD — the idle drift plus each device's learned effect (gain), with day and night fit separately when grow lights are present.
+- **Forecast self-test** — the model replays the most recent data 15 minutes ahead and compares with assuming no change; each metric shows passed / failed / pending, and a failing model's confidence is halved until it can predict.
+- **Switch-on response** per device — how far the reading moves after a device turns on, how long before it starts, and when it reaches 63 % of the change. *In plain terms: "when this device turns on, it moves the reading by X, it takes Y minutes to start, and it's most of the way there by Z minutes."*
+- **Cross-coupling grid** and an **intake-air vs. tent** comparison — the learned ventilation term from the blower.
+- **Learning profiles** — save and reload named datasets, kept in a durable per-panel store that survives recorder purges.
+
+Each panel that reports humidity also exposes an **AI Confidence** (0–100 %) sensor. The learning model is documented per entity in [docs/ENTITIES.md](https://github.com/cobragt2000/spider_farmer_bridge/blob/main/docs/ENTITIES.md#adaptive-climate-ai-learning).
 
 ---
 

@@ -15,6 +15,7 @@
 - [AI Climate](AI%20Climate)
 - [SE-series light card](SE-series%20Light%20Card)
 - [Alerts blueprint](Alerts%20Blueprint)
+- [Smart irrigation](Smart%20Irrigation)
 - [Time-lapse](Time-lapse)
 - [PPFD visualizer](PPFD%20Visualizer)
 

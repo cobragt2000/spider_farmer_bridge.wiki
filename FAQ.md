@@ -57,7 +57,7 @@ The integration is designed for a single HA instance. Multi-controller setups ar
 
 ### What's the AI Climate feature?
 
-The AI Climate layer learns your tent's climate profile — how each device moves temperature, humidity, VPD, etc. It observes first (no actuation), then can optionally drive climate devices to hold grow targets. See **[AI Climate](AI%20Climate)** for the full spec.
+The AI Climate layer learns your tent's climate profile — how each device moves temperature, humidity, VPD, etc. It is **observe-only**: it watches your sensors and each device's on/off to learn how the room responds, and **never switches anything**. See **[AI Climate](AI%20Climate)** for the full spec.
 
 ### What devices are supported?
 

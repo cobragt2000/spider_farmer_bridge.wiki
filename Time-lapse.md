@@ -19,15 +19,25 @@
 
 ## Setup
 
-Add the card and point it at a `camera.*` entity.
+Add a *Spider Time-lapse Card* and open its editor (⋮ → Edit): give it a **Title** (optional — blank = named after the camera), pick its **Camera**, choose the **storage folder**, and set the capture **Interval**. Intervals: **5, 10, 15, 20, 30 minutes, 1 hour, or 1 day.**
 
 ---
 
-## Features
+## How it works
 
-- **Live/burned env overlay** — optional overlay of environment readings on frames
-- **MP4 export** — export the time-lapse as an MP4 video
-- **Scrub/play** — scrub through captured frames and play the time-lapse
+- **One card = one time-lapse.** Each card captures, stores and serves its own time-lapse. Add another card with a different Title and camera for a second one; two cards with the *same* Title + camera + interval point at the *same* time-lapse. Each instance defaults its storage to `/media/sf_timelapse/<Title_camera_interval>` (a `/media` path also surfaces the finished video in Home Assistant's media browser).
+- **Captures land on the clock.** Frames are taken on the interval's wall-clock boundary, not relative to when you pressed Start — a 5-minute time-lapse fires at :00/:05/:10…, hourly on the hour, daily at midnight. For a **1-day** interval the card shows the exact next capture time.
+- **Env overlay, your way.** Optionally stamp live readings onto each frame — Timestamp, Day, Temp, Humidity, VPD, CO2, PPFD. Pick which readings, **group them** or **place each one independently by dragging**, set the **text size** and **colour**, show/hide labels, lay them out **stacked or in a single row**, and choose which panel to read env from. The overlay can be drawn **live on the card** or **burned into the exported video**. A bundled font renders units like **µmol** and **°F** identically on every host.
+- **Secure by design.** Frames and videos are served only through an authenticated endpoint using short-lived **signed URLs** — nothing ever sits on an unauthenticated URL, and the storage picker refuses `/www`.
+- **Survives restarts & hiccups.** Each capture **resumes its own session** after a Home Assistant reboot, so a time-lapse stays continuous instead of fragmenting. If a camera briefly goes unavailable, the capture **retries quickly** (gentle backoff) and the loop can never die.
+
+---
+
+## Card controls
+
+The live latest frame, frame count + total size, a scrub/play bar, Start/Stop, and **Export MP4** / **Download MP4**.
+
+See [docs/ENTITIES.md](https://github.com/cobragt2000/spider_farmer_bridge/blob/main/docs/ENTITIES.md#time-lapse) for the per-instance `sensor.sf_timelapse_<name>` attributes and the `sf.timelapse_*` services.
 
 ---
 

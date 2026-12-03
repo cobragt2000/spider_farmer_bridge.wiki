@@ -41,7 +41,7 @@
 
 ## Installation
 
-The blueprint auto-installs on startup — after installing or updating the integration and restarting, it's already there under **Settings → Automations → Blueprints**, with no manual import. The copy is best-effort and runs in an executor (never blocks setup); it writes only when the file is missing or when its own managed copy changed, so your automations and any edits are never overwritten.
+The blueprint auto-installs on startup — after installing or updating the integration and restarting, it's already there under **Settings → Automations & scenes → Blueprints**, with no manual import. The copy is best-effort and runs in an executor (never blocks setup); it writes only when the file is missing or when its own managed copy changed, so your automations and any edits are never overwritten.
 
 ---
 

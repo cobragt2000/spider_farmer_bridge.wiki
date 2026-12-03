@@ -2,7 +2,7 @@
 
 # 🏷️ Entity ID Scheme
 
-**Naming convention and structure for all Spider Farmer Bridge entities.**
+**How the integration names Home Assistant entities.**
 
 [![Home](https://img.shields.io/badge/🏠_Home-2ea44f?style=for-the-badge)](Home)
 [![Dashboard card](https://img.shields.io/badge/🖥️_Card-0969da?style=for-the-badge)](Dashboard%20Card)
@@ -13,73 +13,81 @@
 </div>
 
 > [!TIP]
-> **Quick Summary:** Entity IDs follow the pattern `sf_<panel_mac>_<type>_<field>`. Panel MAC addresses are lowercase hex without colons. Types include `temp`, `humi`, `ppfd`, `co2`, `vpd`, `light`, `fan`, `blower`, `outlet`, `soil`, and more.
+> **Quick Summary:** Entity IDs follow the pattern `<domain>.sf_<slot>_<field>`, where the slot is stable and the field describes the role.
 
 ---
 
-## Naming convention
+## The pattern
 
-All entities use the `sf` domain prefix:
+The pattern is:
 
 ```
-sf_<panel_mac>_<type>_<field>
+<domain>.sf_<slot>_<field>
 ```
 
-| Component | Format | Example |
-|---|---|---|
-| **Domain** | `sf` | `sensor.sf_dp1_temp_air` |
-| **Panel MAC** | Lowercase hex, no colons | `dp1` = `f478...` → `sf_f478...` |
-| **Type** | Short descriptor | `temp`, `humi`, `ppfd`, `co2`, `vpd`, `light`, `fan`, `blower`, `outlet`, `soil` |
-| **Field** | Specific measurement | `air`, `leaf`, `brightness`, `speed`, `mode` |
+- `<domain>` is the Home Assistant domain: `sensor`, `binary_sensor`, `switch`, `select`, `number`, `text`, `light`, `fan`, `button`.
+- `sf` is the integration's fixed prefix.
+- `<slot>` is the logical slot assigned first-seen and persisted.
+- `<field>` is the role suffix for that entity.
 
 ---
 
-## Entity types by category
+## Slots
 
-### Sensors (read-only)
-
-| Type | Example ID | Description |
-|---|---|---|
-| Temperature | `sensor.sf_<mac>_temp_air` | Air temperature |
-| Temperature | `sensor.sf_<mac>_temp_leaf` | Leaf temperature |
-| Humidity | `sensor.sf_<mac>_humi_air` | Air humidity |
-| Humidity | `sensor.sf_<mac>_humi_leaf` | Leaf humidity |
-| VPD | `sensor.sf_<mac>_vpd` | Vapor pressure deficit |
-| CO₂ | `sensor.sf_<mac>_co2` | CO₂ concentration |
-| PPFD | `sensor.sf_<mac>_ppfd` | Photosynthetic photon flux |
-| WiFi Signal | `sensor.sf_<mac>_wifi_rssi` | Current RSSI in dBm |
-
-### Controls
-
-| Type | Example ID | Description |
-|---|---|---|
-| Light | `light.sf_<mac>_light_1` | Light on/off + brightness |
-| Fan | `fan.sf_<mac>_fan_1` | Fan speed control |
-| Blower | `fan.sf_<mac>_blower` | Blower speed control |
-| Switch | `switch.sf_<mac>_outlet_<n>` | Power strip outlet |
-| Select | `select.sf_<mac>_outlet_<n>_mode` | Outlet mode (Manual/Auto/Linked) |
-| Number | `number.sf_<mac>_target_temp` | Target temperature |
-
-### Text entities
-
-| Type | Example ID | Description |
-|---|---|---|
-| Custom name | `text.sf_<mac>_outlet_<n>_name` | Custom outlet name |
-| Schedule | `text.sf_<mac>_outlet_<n>_schedule` | Outlet schedule |
+- Display Panels / controllers: `dp1`, `dp2`, ...
+- AC5 / AC10 power strips: `ac5`, `ac10`
+- Soil probes: `soil1`, `soil2`, ... (scoped per controller, so `sf_dp1_soil1` and `sf_dp2_soil1` are different probes)
+- SE-series standalone light: its own slot, `se1`, ...
 
 ---
 
-## Device nesting
+## Examples
 
-- **Power strips** (AC5/AC10) are nested under their host panel automatically.
-- **SE-series lights** in Linked mode sit top-level (not nested) — see **[Features & Backlog](Features%20%26%20Backlog)** for the nesting backlog item.
-- **Environment sub-devices** are nested under their controller via `_relink_via_device`.
+| Entity ID | What it is |
+|---|---|
+| `sensor.sf_dp1_temperature` | air temperature on Display Panel 1 |
+| `sensor.sf_dp1_humidity` | air humidity on Display Panel 1 |
+| `sensor.sf_dp1_co2` | air CO2 on Display Panel 1 |
+| `sensor.sf_dp1_vpd` | vapor pressure deficit on Display Panel 1 |
+| `sensor.sf_dp1_ppfd` | photosynthetic photon flux density on Display Panel 1 |
+| `light.sf_dp2_light_1` | Display Panel 2, light port 1 |
+| `fan.sf_dp1_fan` | fan |
+| `fan.sf_dp1_blower` | exhaust blower |
+| `switch.sf_ac10_outlet_3` | AC10 strip, outlet 3 |
+| `select.sf_ac10_outlet_3_mode` | outlet 3 mode: Manual / Time Slot / Cycle / Temperature / Humidity / CO2 / Drip Irrigation |
+| `sensor.sf_dp1_soil2_moisture` | probe 2 on Display Panel 1 |
+| `sensor.sf_dp1_soil2_temperature` | probe 2 temperature on Display Panel 1 |
+| `sensor.sf_dp1_soil2_ec` | probe 2 electrical conductivity on Display Panel 1 |
+| `sensor.sf_dp1_soil_avg_moisture` | per-device soil average across all probes on dp1 |
+| `sensor.sf_se1_schedule` | SE light decoded schedule: period count as state, periods list as an attribute |
+| `sensor.sf_dp1_fw_version` | controller firmware |
+| `sensor.sf_dp1_hw_version` | controller hardware revision |
+| `sensor.sf_dp1_uptime` | controller uptime |
+| `sensor.sf_dp1_wifi_rssi` | Wi-Fi RSSI in dBm |
+| `button.sf_dp1_reboot` | reboots the controller |
+| `sensor.sf_dp1_ai_confidence` | adaptive-climate learning confidence, 0-100 % |
+| `number.sf_dp1_env_temp_day` | an environment day/night target |
+
+---
+
+## How it behaves
+
+- **Role-based and slot-stable:** The entity ID stays the same when you swap hardware, so history, automations and dashboards keep working.
+- **Display NAMES stay physical:** For example, "SF Display Panel A1B2"; the integration uses `has_entity_name`, so the full friendly name is "<device name> <entity>". Only the entity ID is slot-based.
+- **Unique IDs are MAC / serial-based underneath:** Editing a slot never touches a device's identity or its history.
+- **Slots (soil probes included) are editable in Configure -> Device mappings:** History follows the slot.
+- **Evidence-based:** An entity appears only when the controller actually reports the matching block or field, so a partial setup shows exactly what it has and nothing more.
+- **Where an accessory has both a read-only value sensor and a settable control for the same quantity**, the control's display name is suffixed `(set)` so the two are distinguishable in pickers. Both share the same field slug, so their entity IDs are unchanged — only the display name differs.
+
+---
+
+## Full reference
+
+The complete list of every entity the integration creates — grouped by function, with each field suffix and description (including the metered S-Station's power and energy sensors) — is in [docs/ENTITIES.md](https://github.com/cobragt2000/spider_farmer_bridge/blob/main/docs/ENTITIES.md) in the repository.
 
 ---
 
 <div align="center">
-
----
 
 **[← Supported lights](Supported%20Lights)** · **[← Firmware compatibility](Firmware%20Compatibility)** · **[← FAQ](FAQ)** · **[← Home](Home)**
 

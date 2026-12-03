@@ -70,6 +70,12 @@ Configure your router to:
 
 The devices still dial `8883`; the router forwards that traffic to your HA proxy. The phone app works normally through the real cloud.
 
+> [!WARNING]
+> **Same subnet? Enable Masquerade / SNAT on the rule.** If the controllers and the HA host sit on the **same subnet**, a destination-NAT-only redirect breaks: HA replies *directly* to the device from its own IP instead of the cloud IP the device dialed, the device drops the reply, the TCP handshake never completes, and the proxy log stays silent **even though the rule's hit counter climbs**. Turn on the rule's **Masquerade / SNAT / NAT reflection** option so replies go back through the router. (pfSense: NAT reflection + associated outbound NAT; UniFi/others: tick Masquerade on the NAT rule.) Putting the controllers on their own VLAN avoids this, as does Option A.
+
+> [!IMPORTANT]
+> **A DNS override by itself is not enough — the most common setup mistake.** Pointing `sf.mqtt.spider-farmer.com` at the HA host only changes *where* the device connects, not *which port*: it still dials `8883` while the proxy listens on `8000`, so the connection lands on a port nothing is proxying and the device stays offline. You also need the **port redirect `8883 → 8000`**, and the DNS record should point at **the router that performs the redirect**, not straight at HA — otherwise, on a flat LAN, the device talks to HA directly and the router never sees the traffic to redirect.
+
 ---
 
 ## Option C — OpenWrt / travel-router redirect
@@ -78,6 +84,18 @@ Similar to Option B but using a dedicated OpenWrt or travel router as an interme
 - Your main router can't do NAT/DNS overrides
 - You want a portable, repeatable setup
 - You need multiple HA hosts sharing one router
+
+---
+
+## Symptom decoder
+
+Run `tcpdump -i any -n port 8883 or port 8000` on the HA host while a controller retries — where it gets stuck tells you what to fix:
+
+| What you see | What it means | Fix |
+|---|---|---|
+| **SYN → SYN/ACK → RST, no TLS** | DNAT without SNAT — HA replies from its own IP and the device drops it | Enable **masquerade / SNAT** on the redirect rule |
+| **No `:8883` at all, only `:1883`** | The controller is reaching HA's MQTT broker directly — a leftover retry while the `8883` path never completes | Fix the `8883` redirect + masquerade first; the `:1883` noise stops once the real TLS session lands |
+| **Nothing reaches HA** | DNS still points at HA on a flat LAN (device talks to HA directly), or the firewall rule / interface is wrong | Point DNS at the router doing the redirect, and recheck the rule |
 
 ---
 

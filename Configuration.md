@@ -1,62 +1,53 @@
 <div align="center">
 
-# ⚙️ Configuration
+# 🔧 Configuration
 
-**Integration options, AP backends, status dashboard, and first-time pairing.**
+**Integration configuration options for Spider Farmer Bridge.**
 
 [![Home](https://img.shields.io/badge/🏠_Home-2ea44f?style=for-the-badge)](Home)
 [![Connecting the devices](https://img.shields.io/badge/📡_Connect-0969da?style=for-the-badge)](Connecting%20the%20devices)
 [![Dashboard card](https://img.shields.io/badge/🖥️_Card-8250df?style=for-the-badge)](Dashboard%20Card)
-[![Troubleshooting](https://img.shields.io/badge/🩺_Support-cf222e?style=for-the-badge)](Troubleshooting)
+[![Troubleshooting](https://img.shields.io/badge/🩺_Troubleshooting-cf222e?style=for-the-badge)](Troubleshooting)
 
 ---
 </div>
 
 > [!TIP]
-> **Quick Summary:** The integration has a handful of options behind the gear icon. The AP backend defaults to `auto` (works for most setups). First-time pairing involves creating the hotspot, putting the controller in pairing mode, and selecting the hotspot in the SF app.
+> **Quick Summary:** The integration's own configuration options are accessed via Settings -> Devices & Services -> Spider Farmer Bridge -> Configure. There are five sections in the Configure menu: Settings, Device mappings, Migrate device, Adaptive climate (AI), and Climate zones.
 
 ---
 
-## AP backends explained
+## The Configure menu
 
-| Backend | What it does | When to use |
-|---|---|---|
-| `auto` *(default)* | Uses NetworkManager if running, else hostapd. | Leave this unless you hit trouble. |
-| `nmcli` | NetworkManager creates the AP connection (mode `ap`, static IP). Our dnsmasq still does DHCP + DNS override. | HAOS/Supervised — coexists with the NM that already runs there. |
-| `hostapd` | Raw hostapd owns the radio directly. | When NM isn't present, or you've already freed the interface from it. |
-
----
-
-## Status dashboard
-
-The add-on has a Web UI (the **Open Web UI** button on the add-on page). It shows:
-
-- AP settings and DNS redirect target
-- Whether the Bridge proxy is **listening on :8883**
-- A live table of **Wi-Fi clients** currently joined (name / IP / MAC / lease)
+| Section | What it does |
+|---|---|
+| Settings | The listen port, the upstream host / port, Allow device control (a live toggle), Preserve customizations & history on removal, and the diagnostic log toggle / path / retention. |
+| Device mappings | View and edit every device's and soil probe's logical slot; entity IDs re-align on submit. |
+| Migrate device | Hardware replacement with identity transfer (pick old and new; same type enforced; entity IDs, history, automations and the logical slot transfer to the replacement, and the old device is removed). |
+| Adaptive climate (AI) | Turn learning on and, optionally, pick which panels learn (per-panel opt-in; leave it empty and every controller that reports humidity is learned). It is observe-only — it never actuates anything. |
+| Climate zones | Group a panel with external Home Assistant devices (third-party smart plugs running a heater, humidifier, dehumidifier, cooler, fan or light) and give each one a role, so the adaptive-climate model can learn from climate gear outside the Spider Farmer ecosystem. |
 
 ---
 
-## First-time pairing
+## Key options
 
-1. Install and start the add-on; confirm the `SF-Bridge` network appears.
-2. Put the GGS controller into pairing mode: **hold the mode button ~5 seconds** until it advertises for setup.
-3. In the **Spider Farmer phone app**, add/pair the device and, when it asks which Wi-Fi network to join, choose the **`SF-Bridge`** hotspot (enter the password you set).
-4. The controller joins the hotspot, resolves the cloud endpoint to your local proxy, and the integration's entities come to life.
+### Allow device control
+Device control (Home Assistant -> device) is gated behind this checkbox, default OFF, and is toggleable live. With control off the integration is read-only and commands raise a visible error. It is required for outlet schedules, manual control, the Reboot button, and the AI learning layer (which needs to see device on/off).
 
-> [!NOTE]
-> The controller must join the `SF-Bridge` hotspot for the DNS override to work. The proxy relays to the real cloud so the phone app keeps working normally.
+### Preserve customizations & history on removal
+Snapshots entity renames, icons, areas, and hidden/disabled flags to config/sf/preserved_registry.json — outside the integration folder, so it survives a full reinstall and restores automatically. Uncheck it for a clean removal that also purges the integration's recorder history and statistics.
+
+### Diagnostic log
+Options-toggled, daily-rotating with 1-30 day retention, written off the event loop and separate from Home Assistant's own log. You set the toggle, the path, and the retention here.
+
+### Listen port
+The proxy's listen port. Set it to something other than 8883 (for example 8000), because the Mosquitto / MQTT broker add-on already binds 8883 on the Home Assistant host.
 
 ---
 
-## Settings overview
+## Hotspot add-on
 
-> [!NOTE]
-> Settings are accessed via the integration's gear icon in **Settings → Devices & Services → Spider Farmer Bridge → Configure**. Key options include:
-> - **Allow device control** — enables command injection back to devices (required for AI Climate, outlet schedules, and manual control)
-> - **Adaptive climate (AI)** — enables the AI climate learning layer
-> - **AP backend** — see table above
-> - **Listen port** — default port for the proxy listener (not 8883)
+The Spider Farmer Hotspot add-on (AP backends, first-time pairing, its status page) is configured in the add-on itself, not here. See the [Connecting the devices](Connecting%20the%20devices) page for that.
 
 ---
 

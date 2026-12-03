@@ -63,7 +63,7 @@ Firmware updates can change the protocol. Check **[Firmware compatibility](Firmw
 > [!NOTE]
 > If entities still don't appear after checking the above:
 
-1. **Verify the proxy is listening** — check the add-on's status page for "listening on :8883"
+1. **Verify the proxy is listening** — confirm the integration is listening on its configured **listen port** (e.g. `:8000`), *not* `:8883` (the MQTT broker add-on owns `:8883` on the HA host; the devices still dial `:8883`, and your redirect or the hotspot forwards that to the proxy's port)
 2. **Check Wi-Fi clients** — confirm controllers are joined to the hotspot (or router redirect is active)
 3. **Review integration logs** — look for connection errors or frame parsing warnings
 4. **Test with a single controller** — isolate to one device to rule out multi-device conflicts
