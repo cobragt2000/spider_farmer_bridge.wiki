@@ -26,14 +26,12 @@
 | **Passive firmware catalog** | 🔵 Backlogged | Record every `ota` {model, ver, url, len, md5} the bridge witnesses into `firmware_catalog.json`. Grows as updates happen. |
 | **Firmware version sensor + `update` entity** | 🔵 Backlogged | Installed = sys.ver; latest = newest catalogued ver; live in_progress + progress % from getOtaInfo. |
 | **Flash/rollback action** | 🔵 Backlogged | Opt-in, gated + warned. Injects `ota` command to flash any catalogued version. Real brick risk — behind allow-control + explicit confirmation. |
-| **Firmware image analysis** | ✅ Complete | ESP32/ESP-IDF/mbedTLS/bluedroid target confirmed. md5 matches OTA command. |
 
 ### 🌡️ AI Climate Control
 
 | Feature | Status | Notes |
 |---|---|---|
 | **Adaptive (AI) climate control** | 🔵 Backlogged | Numeric learned controller runs the loop; local LLM (Ollama) is optional advisor. Phases P0–P4. Full spec in [[AI Climate]]. |
-| **Saved learning profiles / model library** | ✅ Shipped | Save, load and delete named learning profiles via the `sf.ai_save_profile` / `sf.ai_load_profile` / `sf.ai_delete_profile` services; datasets live in a durable per-panel store. Re-import to warm-start a new grow with the same device set. |
 
 ### 🔌 Cloud & Entity Management
 
@@ -59,8 +57,6 @@
 
 | Feature | Status | Notes |
 |---|---|---|
-| **AI Stats card** | ✅ Shipped | `custom:spider-ai-card` — observe-only, opt-in. See [[AI Climate]] for details. |
-| **PPFD + AI Climate as tabs in main card** | ✅ Shipped | Added in 3.20.43 (card 0.21.141). Settings toggles `ppfd_tab`/`ai_tab`, auto-bound to card's panel via embedded elements. |
 | **AI tile "Overall" column clarity** | 🔵 Backlogged | Overall confidence can sit above the worse regime (Day/Night). Options: blend, relabel, or drop. Decision: leave as-is for now. |
 | **External / undetected lights** | 🔵 Backlogged | Let user declare a light the integration can't see. Watts + schedule → regressor in AI fit. PPFD: rough estimate from watts. |
 
@@ -68,17 +64,9 @@
 
 | Feature | Status | Notes |
 |---|---|---|
-| **Built-in Time-lapse tab** | ✅ Shipped (3.19.409) | Settings toggle, embedded standalone card. Phase 1 complete. |
 | **Change snapshot interval on the fly** | 🔵 Backlogged | Live picker in tab → `sf.timelapse_configure`. Needs tl_id/folder decoupling. |
-| **Day/night capture window** | ✅ Shipped | Capture **all** the time, **daytime only** (lights on) or **night only** (lights off), via the `capture_window` field of `sf.timelapse_configure`. Day/night follows the daytime schedule of the panel you read env from; with no panel it keeps capturing around the clock. |
 | **Video list with Download + Delete** | 🔵 Backlogged | Auto-timestamp filenames. Collapsible list under stage or in Settings. |
 | **Date-range / "last N days" export** | 🔵 Backlogged | Optional — export a slice instead of full session. |
-
-### 🐛 Bug Backlog
-
-| Bug | Status | Notes |
-|---|---|---|
-| **set_outlet_schedule rejects bare switch entity** | ✅ Fixed | Regex `^ggs_([0-9a-f]+)_outlet_(\d+)_` required a trailing `_`, so the bare outlet switch (uid `ggs_{mac}_outlet_{n}`) was rejected. Loosened to `_outlet_(\d+)(?:_|$)`; covered by a regression test. |
 
 ---
 
