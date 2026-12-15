@@ -21,6 +21,16 @@
 
 Set it up entirely from the UI — add the card and use its **visual editor** (no YAML): pick the light model, entities, unit system (`auto` follows your Home Assistant unit system, or force `metric` / `imperial`) and the brightness source.
 
+Prefer YAML? Here's the equivalent:
+
+```yaml
+type: custom:ppfd-3d-card
+light_model: SE4500      # fixture model — see Supported lights
+panel: dp1               # panel to read live brightness from (optional)
+unit_system: auto        # auto | metric | imperial
+title: PPFD Visualizer   # optional
+```
+
 <div align="center">
 
 <table>

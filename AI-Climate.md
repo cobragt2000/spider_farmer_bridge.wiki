@@ -21,6 +21,14 @@
 
 Add the card and pick the panel in its **visual editor** (no YAML). Turn learning on in **Settings → *Adaptive climate (AI)*** and, optionally, pick **which panels** learn — per-panel opt-in; leave it empty and every controller that reports humidity is learned.
 
+Prefer YAML? Here's the equivalent:
+
+```yaml
+type: custom:spider-ai-card
+panel: dp1               # which panel's learning to show (optional)
+title: AI Climate Stats  # optional
+```
+
 <div align="center">
 
 <table>

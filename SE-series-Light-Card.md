@@ -19,10 +19,15 @@
 
 ## Setup
 
+Add a *Spider Farmer Light Card* and set it up in its **visual editor** — no YAML needed: pick the **SE light** (or leave it on **Auto** for the first one found), set an optional **title**, and choose an **accent colour**. The card appears once at least one SE-series light is online.
+
+Prefer YAML? Here's the equivalent:
+
 ```yaml
 type: custom:spider-light-card
-light: se1          # the SE light's slot (sf_se1_*); defaults to the first found
+light: se1          # SE light slot (sf_se1_*); omit or "" = Auto (first found)
 title: Grow Light   # optional
+accent: "#ff8800"   # optional accent colour
 ```
 
 <div align="center">

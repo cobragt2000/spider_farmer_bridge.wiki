@@ -21,6 +21,16 @@
 
 Add a *Spider Time-lapse Card* and open its editor (⋮ → Edit): give it a **Title** (optional — blank = named after the camera), pick its **Camera**, choose the **storage folder**, and set the capture **Interval**. Intervals: **5, 10, 15, 20, 30 minutes, 1 hour, or 1 day.**
 
+Prefer YAML? Here's the equivalent:
+
+```yaml
+type: custom:spider-timelapse-card
+camera: camera.grow_tent   # any camera.* entity
+interval: 1800             # seconds between frames (1800 = 30 min)
+title: Grow Diary          # optional (blank = named after the camera)
+storage_dir: /media/sf_timelapse/grow   # optional
+```
+
 <div align="center">
 
 <table>
