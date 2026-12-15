@@ -20,7 +20,7 @@
 ## Verified firmware
 
 | Device | Hardware rev | Current firmware | Older known firmware |
-|---|---|---|---|
+|---|:---:|:---:|:---:|
 | **Display controller** (DP-series, e.g. the panel controllers) | 2.x | **3.20** | 3.14 |
 | **Power Strip AC5** | S-ZC5 | **3.14** | — |
 | **Power Strip AC10** | S-ZC10 | **3.14** | — |
@@ -51,14 +51,10 @@ The hotspot add-on's **`block_updates`** option can hold your controllers on the
 
 ## Planned firmware features (backlogged)
 
-> [!NOTE]
-> **Passive firmware catalog** — record every `ota` {model, ver, url, len, md5} the bridge witnesses into `firmware_catalog.json`. Grows as updates happen; the only reliable "what's available" we can get.
-
-Planned related features:
+Still planned:
 
 | Feature | Status | Notes |
 |---|---|---|
-| **Firmware version sensor + `update` entity** | ✅ Shipped | Shipped as a cloud check — installed = device firmware; latest from the Spider Farmer cloud while signed in; report-only. See Firmware update checks above. |
 | **Flash/rollback action** | 🔵 Backlogged | Opt-in, gated + warned. Injects `ota` command to flash any catalogued version. Real brick risk — behind allow-control + explicit confirmation. |
 
 ---

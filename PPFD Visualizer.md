@@ -38,6 +38,21 @@ Set it up entirely from the UI — add the card and use its **visual editor** (n
 
 Choose how plants sit in the tent — **Row, Grid (rows × columns), Perimeter or Custom** (drag each plant on a top-down map) — and the canopy PPFD is estimated at each plant's real position (centre-bright, dimmer at the edges).
 
+<div align="center">
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_04.png" width="260"><br><sub><b>Row</b></sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_05.png" width="260"><br><sub><b>Grid</b> (rows × columns)</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_06.png" width="260"><br><sub><b>Perimeter</b></sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_03.png" width="260"><br><sub><b>Custom</b> — drag each plant on the top-down map</sub></td>
+</tr>
+</table>
+
+</div>
+
 ---
 
 ## Calibration

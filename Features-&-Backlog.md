@@ -24,7 +24,6 @@
 | Feature | Status | Notes |
 |---|---|---|
 | **Passive firmware catalog** | 🔵 Backlogged | Record every `ota` {model, ver, url, len, md5} the bridge witnesses into `firmware_catalog.json`. Grows as updates happen. |
-| **Firmware version sensor + `update` entity** | ✅ Shipped | Shipped as a cloud check — installed = device firmware; latest from the Spider Farmer cloud while signed in; report-only. See [[Firmware Compatibility]]. |
 | **Flash/rollback action** | 🔵 Backlogged | Opt-in, gated + warned. Injects `ota` command to flash any catalogued version. Real brick risk — behind allow-control + explicit confirmation. |
 
 ### 🌡️ AI Climate Control
