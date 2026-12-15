@@ -17,6 +17,37 @@
 
 ---
 
+## Setup
+
+Add a *Spider Farmer Card* and set it up in its **visual editor** (no YAML): pick the **panel** it shows, tick the **outlet strips** to list on the Outlets tab, and optionally set a **title** and the **default tab**.
+
+Prefer YAML? Here's the equivalent:
+
+```yaml
+type: custom:spider-farmer-card
+panel: dp1                   # the display panel's slot (sf_dp1_*)
+outlets: [dp1, ac5, ac10]    # slots whose outlet modes to show on the Outlets tab (optional)
+title: Grow Tent             # optional
+default_tab: overview        # optional: "overview" (default), "environment", "outlets", "calibration", "alerts", or "log"
+```
+
+Entities render only when they exist, so partial setups display cleanly: each of the Environment, Outlets, and Calibration tabs appears only when that panel actually has the matching entities. The card element is loaded globally by the integration, but has no effect until you add it to a dashboard.
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_01.png" width="220"><br><sub><b>Overview</b> — parameter tiles with targets, trend arrows &amp; the Day-Cycle badge</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_02.png" width="220"><br><sub><b>Environment</b> — day/night targets, dead zones &amp; the Leaf-VPD band</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_03.png" width="220"><br><sub><b>Calibration</b> — air &amp; per-probe soil offsets, Leaf VPD, sensor cleaning</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_04.png" width="220"><br><sub><b>Alerts</b> — climate/substrate thresholds &amp; Other-Device flags</sub></td>
+</tr>
+</table>
+
+</div>
+
+---
+
 ## Five bundled cards
 
 | Card | Description |
@@ -42,38 +73,7 @@ The main card (`custom:spider-farmer-card`) is a single tabbed card:
 | **Alerts** | Editable alarm thresholds, mirroring the app's Alarm Settings: Climate (Air Temp, Humidity, VPD, CO2, PPFD), Substrate (Soil Temp, WC, Soil EC), and Other Device flags. Each has an enable toggle and Max/Min limits; edits are staged and written together with Save. |
 | **Log** | The app's Notification screen: decoded alarm history with raised (red) / restored (green) markers, Device and Type filters, and a date picker that defaults to the current day. Shows that day's entries, newest first (capped at ten rows, scroll for the rest). Appears once the controller's Alarms sensor has data. |
 
-<div align="center">
-
-### The main tent tabs
-
-<table>
-<tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_01.png" width="220"><br><sub><b>Overview</b> — parameter tiles with targets, trend arrows &amp; the Day-Cycle badge</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_02.png" width="220"><br><sub><b>Environment</b> — day/night targets, dead zones &amp; the Leaf-VPD band</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_03.png" width="220"><br><sub><b>Calibration</b> — air &amp; per-probe soil offsets, Leaf VPD, sensor cleaning</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_04.png" width="220"><br><sub><b>Alerts</b> — climate/substrate thresholds &amp; Other-Device flags</sub></td>
-</tr>
-</table>
-
-</div>
-
 On the device tiles, mode-dependent settings (schedules, cycles, speeds) are staged as you edit and committed as one atomic write when you press **Save** — under the hood the card calls the `sf.apply_bundle` service.
-
----
-
-## Setup
-
-Add it to a dashboard once installed:
-
-```yaml
-type: custom:spider-farmer-card
-panel: dp1                   # the display panel's slot (sf_dp1_*)
-outlets: [dp1, ac5, ac10]    # slots whose outlet modes to show on the Outlets tab (optional)
-title: Grow Tent             # optional
-default_tab: overview        # optional: "overview" (default), "environment", "outlets", "calibration", "alerts", or "log"
-```
-
-Entities render only when they exist, so partial setups display cleanly: each of the Environment, Outlets, and Calibration tabs appears only when that panel actually has the matching entities. The card element is loaded globally by the integration, but has no effect until you add it to a dashboard.
 
 ---
 
