@@ -56,6 +56,13 @@ Firmware updates can change the protocol. Check **[Firmware compatibility](Firmw
 1. Use the Hotspot add-on's **`block_updates`** option (blackholes only the firmware-download host).
 2. Or configure your router to block the firmware server.
 
+### Can't sign in to the Spider Farmer account (or cloud features missing)
+
+1. Cloud sign-in (**Configure → Spider Farmer account**) requires a Spider Farmer email account — accounts that sign in with Google are not supported.
+2. A one-time login code is emailed to your account address.
+3. The cloud features — pulling app outlet names and firmware-update checks — only work while signed in.
+4. If the session stops working (for example after another login elsewhere invalidates it), sign in again under **Configure → Spider Farmer account** in [Configuration](Configuration).
+
 ---
 
 ## Diagnostic checklist

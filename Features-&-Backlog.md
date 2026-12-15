@@ -24,7 +24,7 @@
 | Feature | Status | Notes |
 |---|---|---|
 | **Passive firmware catalog** | 🔵 Backlogged | Record every `ota` {model, ver, url, len, md5} the bridge witnesses into `firmware_catalog.json`. Grows as updates happen. |
-| **Firmware version sensor + `update` entity** | 🔵 Backlogged | Installed = sys.ver; latest = newest catalogued ver; live in_progress + progress % from getOtaInfo. |
+| **Firmware version sensor + `update` entity** | ✅ Shipped | Shipped as a cloud check — installed = device firmware; latest from the Spider Farmer cloud while signed in; report-only. See [[Firmware Compatibility]]. |
 | **Flash/rollback action** | 🔵 Backlogged | Opt-in, gated + warned. Injects `ota` command to flash any catalogued version. Real brick risk — behind allow-control + explicit confirmation. |
 
 ### 🌡️ AI Climate Control
@@ -37,7 +37,7 @@
 
 | Feature | Status | Notes |
 |---|---|---|
-| **Cloud outlet names + templates** | 🔵 Backlogged | Two paths: (1) Cloud-API (capture app traffic, bigger project), (2) Local/HA path — model named config "templates" like custom outlet names. |
+| **Cloud outlet names + templates** | 🟡 Partial | Outlet-name pull **shipped** — sign in under Configure → Spider Farmer account to pull the app's custom outlet names (your Home Assistant names always win). Cloud planting-plan 'templates' still backlogged. |
 | **Entity-list cleanup** | 🔵 Backlogged | Fold read-only sensors into parent attributes. ~280 of 381 entities are controls (must stay). |
 | **SE light device nesting** | 🔵 Backlogged | SE lights sit top-level, not nested under host panel. Preferred: manual "host panel" assignment via config option. |
 

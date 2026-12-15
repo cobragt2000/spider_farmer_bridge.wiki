@@ -13,7 +13,7 @@
 </div>
 
 > [!TIP]
-> **Quick Summary:** Common questions about cloud dependency, entity counts, firmware compatibility, and device control. See the linked pages for detailed answers.
+> **Quick Summary:** Common questions about cloud dependency, entity counts, firmware compatibility, cloud-account sign-in, and device control. See the linked pages for detailed answers.
 
 ---
 
@@ -66,6 +66,22 @@ See **[Supported lights](Supported%20Lights)** for light fixtures, and the **[Ho
 ### What firmware versions are compatible?
 
 See **[Firmware compatibility](Firmware%20Compatibility)** for verified versions and known issues.
+
+---
+
+## Cloud account
+
+### Can I pull my app's outlet names into Home Assistant?
+
+**Yes.** Sign in under **Configure → Spider Farmer account** with your account email and the one-time login code Spider Farmer emails you. The custom outlet names you set in the Spider Farmer app are pulled into Home Assistant, but a name you set yourself in Home Assistant always takes precedence. Signing in also enables firmware-update checks. See [Configuration](Configuration).
+
+### Can I sign in with a Google account?
+
+**No.** Cloud sign-in supports Spider Farmer email accounts only (email + a one-time login code). Accounts that sign in with Google are not supported, because that sign-in is tied to the Spider Farmer app and cannot be performed from Home Assistant. If you use a Google account, move your devices to an email/password Spider Farmer account to use the cloud features.
+
+### Does it tell me when firmware updates are available?
+
+**Yes, while signed in to your Spider Farmer account.** Each controller gets a standard Home Assistant Update entity (under **Settings → Updates** and on the device page) that reports when newer firmware is available. It is report-only — firmware is installed from the Spider Farmer app. See **[Firmware compatibility](Firmware%20Compatibility)**.
 
 ---
 

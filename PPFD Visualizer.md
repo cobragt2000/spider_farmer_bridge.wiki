@@ -21,6 +21,17 @@
 
 Set it up entirely from the UI — add the card and use its **visual editor** (no YAML): pick the light model, entities, unit system (`auto` follows your Home Assistant unit system, or force `metric` / `imperial`) and the brightness source.
 
+<div align="center">
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_01.png" width="300"><br><sub><b>Bench · SF2000 200W</b> — one plant; center 816 / avg 805 / edge 245 µmol, DLI 52.2, peak-flower zone</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_02.png" width="300"><br><sub><b>Tent · SE4500 320W</b> — four plants on a grid; center 788 / avg 629 / edge 404 µmol, transition/early flower</sub></td>
+</tr>
+</table>
+
+</div>
+
 ---
 
 ## Plant placement

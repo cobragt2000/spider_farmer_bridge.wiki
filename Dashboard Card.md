@@ -42,6 +42,21 @@ The main card (`custom:spider-farmer-card`) is a single tabbed card:
 | **Alerts** | Editable alarm thresholds, mirroring the app's Alarm Settings: Climate (Air Temp, Humidity, VPD, CO2, PPFD), Substrate (Soil Temp, WC, Soil EC), and Other Device flags. Each has an enable toggle and Max/Min limits; edits are staged and written together with Save. |
 | **Log** | The app's Notification screen: decoded alarm history with raised (red) / restored (green) markers, Device and Type filters, and a date picker that defaults to the current day. Shows that day's entries, newest first (capped at ten rows, scroll for the rest). Appears once the controller's Alarms sensor has data. |
 
+<div align="center">
+
+### The main tent tabs
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_01.png" width="220"><br><sub><b>Overview</b> — parameter tiles with targets, trend arrows &amp; the Day-Cycle badge</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_02.png" width="220"><br><sub><b>Environment</b> — day/night targets, dead zones &amp; the Leaf-VPD band</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_03.png" width="220"><br><sub><b>Calibration</b> — air &amp; per-probe soil offsets, Leaf VPD, sensor cleaning</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_04.png" width="220"><br><sub><b>Alerts</b> — climate/substrate thresholds &amp; Other-Device flags</sub></td>
+</tr>
+</table>
+
+</div>
+
 On the device tiles, mode-dependent settings (schedules, cycles, speeds) are staged as you edit and committed as one atomic write when you press **Save** — under the hood the card calls the `sf.apply_bundle` service.
 
 ---
@@ -68,11 +83,43 @@ The Overview flags problems at a glance: readings colour against their alarm lim
 
 Power strips add outlet-focused perks: a **quick-toggle row** for fast on/off, a **Copy to…** button that clones one outlet's mode + config to others across any strip, and an **Outlets Log** tab with a 24h/7d on-off timeline per outlet.
 
+<div align="center">
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_06.png" width="220"><br><sub><b>AC5 Overview</b> — climate device tiles (Blower, Heater, Humidifier, Dehumidifier)</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_05.png" width="220"><br><sub><b>Outlets</b> — per-outlet modes, quick-toggle row &amp; indicator-light switch</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_07.png" width="220"><br><sub><b>Outlets Log</b> — 24h/7d on-off timeline per outlet (AC10 shown)</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_08.png" width="220"><br><sub><b>Copy to…</b> — clone one outlet's mode + config to others across any strip</sub></td>
+</tr>
+</table>
+
+</div>
+
 ---
 
 ## Settings
 
 The **Settings** tab groups every option into alphabetized, collapsible sections — all saved to the controller so they follow you across your devices and survive upgrades.
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_Settings_01.png" width="220"><br><sub><b>Settings tab</b> — every option in alphabetized, collapsible sections</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_Settings_02.png" width="220"><br><sub><b>Colours &amp; Tile Appearance</b> — per-mode outlet/device tints, radius, border</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_Settings_07.png" width="220"><br><sub><b>Outlets</b> — custom names, log tab, quick-toggle, remember-on-toggle</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_Settings_10.png" width="220"><br><sub><b>Tile Extras</b> — target lines, trend arrows, dead-zone band, 12h time</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_Settings_11.png" width="220"><br><sub><b>VPD Graph</b> — adds the VPD phase-chart tab + Leaf-VPD overlay</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_Card_Settings_09.png" width="220"><br><sub><b>Temperature Source</b> — point a sensor-less strip at a 3rd-party HA sensor</sub></td>
+</tr>
+</table>
+
+</div>
 
 ---
 

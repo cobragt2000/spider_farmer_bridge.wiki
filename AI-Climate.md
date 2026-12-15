@@ -21,6 +21,18 @@
 
 Add the card and pick the panel in its **visual editor** (no YAML). Turn learning on in **Settings → *Adaptive climate (AI)*** and, optionally, pick **which panels** learn — per-panel opt-in; leave it empty and every controller that reports humidity is learned.
 
+<div align="center">
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_01.png" width="235"><br><sub><b>Combined</b> — overall confidence, samples/models, intake-air → tent deltas</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_04.png" width="235"><br><sub><b>Day</b> — the daytime regime, learned separately (lights on)</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_05.png" width="235"><br><sub><b>Night</b> — the night regime (lights off)</sub></td>
+</tr>
+</table>
+
+</div>
+
 ---
 
 ## What it shows
@@ -31,6 +43,18 @@ Add the card and pick the panel in its **visual editor** (no YAML). Turn learnin
 - **Switch-on response** per device — how far the reading moves after a device turns on, how long before it starts, and when it reaches 63 % of the change. *In plain terms: "when this device turns on, it moves the reading by X, it takes Y minutes to start, and it's most of the way there by Z minutes."*
 - **Cross-coupling grid** and an **intake-air vs. tent** comparison — the learned ventilation term from the blower.
 - **Learning profiles** — save and reload named datasets, kept in a durable per-panel store that survives recorder purges.
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_02.png" width="250"><br><sub><b>Per-metric response models</b> — idle drift + each device's gain, forecast self-test, switch-on response</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_03.png" width="250"><br><sub><b>Cross-coupling grid</b> — each device's learned gain on Temp / Humidity / VPD</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_06.png" width="250"><br><sub><b>Learning data</b> — durable per-panel store, capture rate, coverage &amp; learning speed</sub></td>
+</tr>
+</table>
+
+</div>
 
 Each panel that reports humidity also exposes an **AI Confidence** (0–100 %) sensor. The learning model is documented per entity in [docs/ENTITIES.md](https://github.com/cobragt2000/spider_farmer_bridge/blob/main/docs/ENTITIES.md#adaptive-climate-ai-learning).
 

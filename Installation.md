@@ -42,6 +42,13 @@ Or open it directly:
 
 After restarting, add the integration: **Settings → Devices & Services → Add integration → Spider Farmer Bridge** (or the [one-click link](https://my.home-assistant.io/redirect/config_flow_start/?domain=sf)).
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_01.png" width="760"><br>
+<sub>A healthy install: the integration groups your controllers, strips and soil probes as devices under <b>Settings → Devices &amp; Services</b>.</sub>
+
+</div>
+
 ---
 
 ## Manual
@@ -52,7 +59,7 @@ Copy `custom_components/sf/` from the [latest release](https://github.com/cobrag
 
 ## Next step
 
-Installing the integration alone won't surface any entities — you also need to **get your controllers' traffic to Home Assistant**. See **[Connecting the devices](Connecting%20the%20devices)** for three routing options.
+Installing the integration alone won't surface any entities — you also need to **get your controllers' traffic to Home Assistant**. See **[Connecting the devices](Connecting%20the%20devices)** for four routing options.
 
 ---
 

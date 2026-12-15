@@ -13,7 +13,7 @@
 </div>
 
 > [!TIP]
-> **Quick Summary:** The integration's own configuration options are accessed via Settings -> Devices & Services -> Spider Farmer Bridge -> Configure. There are five sections in the Configure menu: Settings, Device mappings, Migrate device, Adaptive climate (AI), and Climate zones.
+> **Quick Summary:** The integration's own configuration options are accessed via Settings -> Devices & Services -> Spider Farmer Bridge -> Configure. There are eight sections in the Configure menu: Settings, Device mappings, Device accessories, Migrate device, Replace soil probe, Adaptive climate (AI), Climate zones, and Spider Farmer account.
 
 ---
 
@@ -26,6 +26,24 @@
 | Migrate device | Hardware replacement with identity transfer (pick old and new; same type enforced; entity IDs, history, automations and the logical slot transfer to the replacement, and the old device is removed). |
 | Adaptive climate (AI) | Turn learning on and, optionally, pick which panels learn (per-panel opt-in; leave it empty and every controller that reports humidity is learned). It is observe-only — it never actuates anything. |
 | Climate zones | Group a panel with external Home Assistant devices (third-party smart plugs running a heater, humidifier, dehumidifier, cooler, fan or light) and give each one a role, so the adaptive-climate model can learn from climate gear outside the Spider Farmer ecosystem. |
+| Spider Farmer account | Sign in with your account email and a one-time login code to pull your app's custom outlet names into Home Assistant and enable firmware-update checks; Google-login accounts are not supported. |
+| Device accessories | Per-device checkboxes for the accessories a controller actually reports (Light 1, Light 2, Fan). Uncheck one to hide it and tear down its entities — handy for a phantom second light, or a fan-only setup. |
+| Replace soil probe | Swap a soil probe while keeping its slot: the new probe takes the old probe's entity IDs and history, then the old probe is removed. Both must be on the same device and have reported at least once. |
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_09.png" width="250"><br><sub><b>Settings</b> — device control, keep-offline, block-cloud, preserve history, diagnostic log</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_10.png" width="250"><br><sub><b>Device mappings</b> — every device &amp; soil probe's logical slot (drives entity IDs)</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_11.png" width="250"><br><sub><b>Migrate device</b> — replace hardware, keep entity IDs, history &amp; automations</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_12.png" width="250"><br><sub><b>Replace soil probe</b> — new probe inherits the old probe's slot &amp; history</sub></td>
+</tr>
+</table>
+
+</div>
 
 ---
 
@@ -42,6 +60,9 @@ Options-toggled, daily-rotating with 1-30 day retention, written off the event l
 
 ### Listen port
 The proxy's listen port. Set it to something other than 8883 (for example 8000), because the Mosquitto / MQTT broker add-on already binds 8883 on the Home Assistant host.
+
+### Spider Farmer account (cloud)
+Sign in with your Spider Farmer account email and the one-time login code Spider Farmer emails you. Signing in pulls the custom outlet names you set in the Spider Farmer app into Home Assistant and applies them to your outlet switches — a name you have set yourself in Home Assistant always takes precedence, the cloud only names outlets you have not named, and it reverts its own names if you sign out. Signing in also enables firmware-update checks: a standard Home Assistant Update entity per controller shows when newer firmware is available. It is report-only — it never downloads or installs firmware, which is installed from the Spider Farmer app. Only Spider Farmer accounts (an email address plus a one-time login code) are supported; accounts that sign in with Google are not, because that sign-in is tied to the Spider Farmer app. If you use a Google account, move your devices to an email/password Spider Farmer account to use these cloud features.
 
 ---
 

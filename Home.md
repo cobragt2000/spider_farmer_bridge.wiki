@@ -19,7 +19,7 @@
 
 ## What it is
 
-Spider Farmer Bridge is a custom Home Assistant integration that transparently proxies each device's own TLS connection to the Spider Farmer cloud. Your devices keep working in the SF app exactly as before — but every status frame passing through becomes **live HA state**, and Home Assistant can (optionally) inject commands back. You get real entities for temperature, humidity, VPD, CO₂, PPFD, soil probes, lights, fans, blowers, the humidifier / dehumidifier / heater, power-strip outlets, and more — plus a rich dashboard card, an AI climate-learning layer, time-lapse capture, a ready-made alerts blueprint, and a smart-irrigation blueprint.
+Spider Farmer Bridge is a custom Home Assistant integration that transparently proxies each device's own TLS connection to the Spider Farmer cloud. Your devices keep working in the SF app exactly as before — but every status frame passing through becomes **live HA state**, and Home Assistant can (optionally) inject commands back. You get real entities for temperature, humidity, VPD, CO₂, PPFD, soil probes, lights, fans, blowers, the humidifier / dehumidifier / heater, power-strip outlets, and more — plus a rich dashboard card, an AI climate-learning layer, time-lapse capture, a ready-made alerts blueprint, a smart-irrigation blueprint, and optional Spider Farmer account sign-in to pull your app's outlet names and check for firmware updates.
 
 Because everything is local, it keeps working if the internet drops, and your data never leaves the house.
 
@@ -28,7 +28,7 @@ Because everything is local, it keeps working if the internet drops, and your da
 ## New here? Start here
 
 1. **[Installation](Installation)** — add the integration (via the **Marketplace**, formerly HACS, or manually) and restart.
-2. **[Connecting the devices](Connecting%20the%20devices)** — get your controllers' traffic to Home Assistant. Three paths: the **Wi-Fi Hotspot add-on** (no router config), a **router NAT redirect**, or an **OpenWrt / travel-router** redirect.
+2. **[Connecting the devices](Connecting%20the%20devices)** — get your controllers' traffic to Home Assistant. Four paths: the **Wi-Fi Hotspot add-on** (no router config), a **router NAT redirect**, an **OpenWrt / travel-router** redirect, or an **AdGuard Home DNS rewrite**.
 3. **[Configuration](Configuration)** — the handful of options behind the gear icon.
 4. Drop the **[Dashboard card](Dashboard%20Card)** on a view and you're off.
 

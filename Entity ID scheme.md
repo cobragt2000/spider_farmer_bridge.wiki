@@ -68,6 +68,23 @@ The pattern is:
 | `sensor.sf_dp1_ai_confidence` | adaptive-climate learning confidence, 0-100 % |
 | `number.sf_dp1_env_temp_day` | an environment day/night target |
 
+<div align="center">
+
+### These entities in Home Assistant
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_03.png" width="250"><br><sub><b>Sensors</b> — every reported reading is a <code>sensor.*</code> (climate, per-probe soil, VPD, firmware)</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_02.png" width="250"><br><sub><b>Controls</b> — each outlet is a <code>switch.*</code> with its own <code>select.*</code> mode (AC10 shown)</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_05.png" width="250"><br><sub><b>Device controls</b> — Blower, Fan, Heater, Humidifier &amp; lights as switch / number entities</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_07.png" width="250"><br><sub><b>Diagnostic</b> — calibration offsets &amp; substrate as number / select entities</sub></td>
+</tr>
+</table>
+
+</div>
+
 ---
 
 ## How it behaves

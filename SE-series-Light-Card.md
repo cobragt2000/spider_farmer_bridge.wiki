@@ -25,6 +25,13 @@ light: se1          # the SE light's slot (sf_se1_*); defaults to the first foun
 title: Grow Light   # optional
 ```
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Light_Card_01.png" width="330"><br>
+<sub>The SE-series light card — brightness dial + on/off, the Manual / Automatic selector, and the weekday-aware schedule editor (Period 1: M/W/F, 08:00–10:00, 50%, 15m sun-fade).</sub>
+
+</div>
+
 ---
 
 ## Features

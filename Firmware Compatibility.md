@@ -35,6 +35,14 @@
 
 ---
 
+## Firmware update checks
+
+Signing in to your Spider Farmer account (see the [Configuration](Configuration) page) enables firmware-update checks: each controller then gets a standard Home Assistant **Update** entity — shown under **Settings -> Updates** and on the device page — that reports when the Spider Farmer cloud offers newer firmware for it. The installed version is read from the controller itself; the latest version comes from the Spider Farmer cloud.
+
+This is report-only: it tells you an update exists but never downloads or installs firmware — install from the Spider Farmer app, and heed the update caution above (or use the hotspot add-on's **`block_updates`** option to hold a controller on its current firmware). Cloud sign-in needs a Spider Farmer account (email + a one-time login code); accounts that sign in with Google are not supported.
+
+---
+
 ## Holding firmware versions
 
 The hotspot add-on's **`block_updates`** option can hold your controllers on their current firmware — see **[Connecting the devices](Connecting%20the%20devices)**.
@@ -50,7 +58,7 @@ Planned related features:
 
 | Feature | Status | Notes |
 |---|---|---|
-| **Firmware version sensor + `update` entity** | 🔵 Backlogged | Installed = sys.ver; latest = newest catalogued ver; live in_progress + progress % from getOtaInfo. |
+| **Firmware version sensor + `update` entity** | ✅ Shipped | Shipped as a cloud check — installed = device firmware; latest from the Spider Farmer cloud while signed in; report-only. See Firmware update checks above. |
 | **Flash/rollback action** | 🔵 Backlogged | Opt-in, gated + warned. Injects `ota` command to flash any catalogued version. Real brick risk — behind allow-control + explicit confirmation. |
 
 ---
