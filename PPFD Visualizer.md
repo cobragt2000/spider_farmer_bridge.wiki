@@ -35,8 +35,8 @@ title: PPFD Visualizer   # optional
 
 <table>
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_01.png" width="300"><br><sub><b>Bench · SF2000 200W</b> — one plant; center 816 / avg 805 / edge 245 µmol, DLI 52.2, peak-flower zone</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_02.png" width="300"><br><sub><b>Tent · SE4500 320W</b> — four plants on a grid; center 788 / avg 629 / edge 404 µmol, transition/early flower</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_01.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_01.png" width="300"></a><br><sub><b>Bench · SF2000 200W</b> — one plant; center 816 / avg 805 / edge 245 µmol, DLI 52.2, peak-flower zone</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_02.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_02.png" width="300"></a><br><sub><b>Tent · SE4500 320W</b> — four plants on a grid; center 788 / avg 629 / edge 404 µmol, transition/early flower</sub></td>
 </tr>
 </table>
 
@@ -52,12 +52,12 @@ Choose how plants sit in the tent — **Row, Grid (rows × columns), Perimeter o
 
 <table>
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_04.png" width="260"><br><sub><b>Row</b></sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_05.png" width="260"><br><sub><b>Grid</b> (rows × columns)</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_04.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_04.png" width="260"></a><br><sub><b>Row</b></sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_05.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_05.png" width="260"></a><br><sub><b>Grid</b> (rows × columns)</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_06.png" width="260"><br><sub><b>Perimeter</b></sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_03.png" width="260"><br><sub><b>Custom</b> — drag each plant on the top-down map</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_06.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_06.png" width="260"></a><br><sub><b>Perimeter</b></sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_03.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/PPFD_03.png" width="260"></a><br><sub><b>Custom</b> — drag each plant on the top-down map</sub></td>
 </tr>
 </table>
 

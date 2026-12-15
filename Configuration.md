@@ -34,12 +34,12 @@
 
 <table>
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_09.png" width="250"><br><sub><b>Settings</b> — device control, keep-offline, block-cloud, preserve history, diagnostic log</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_10.png" width="250"><br><sub><b>Device mappings</b> — every device &amp; soil probe's logical slot (drives entity IDs)</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_09.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_09.png" width="250"></a><br><sub><b>Settings</b> — device control, keep-offline, block-cloud, preserve history, diagnostic log</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_10.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_10.png" width="250"></a><br><sub><b>Device mappings</b> — every device &amp; soil probe's logical slot (drives entity IDs)</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_11.png" width="250"><br><sub><b>Migrate device</b> — replace hardware, keep entity IDs, history &amp; automations</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_12.png" width="250"><br><sub><b>Replace soil probe</b> — new probe inherits the old probe's slot &amp; history</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_11.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_11.png" width="250"></a><br><sub><b>Migrate device</b> — replace hardware, keep entity IDs, history &amp; automations</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_12.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_12.png" width="250"></a><br><sub><b>Replace soil probe</b> — new probe inherits the old probe's slot &amp; history</sub></td>
 </tr>
 </table>
 

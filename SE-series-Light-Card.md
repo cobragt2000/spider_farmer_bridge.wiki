@@ -32,7 +32,7 @@ accent: "#ff8800"   # optional accent colour
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Light_Card_01.png" width="330"><br>
+<a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Light_Card_01.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Light_Card_01.png" width="330"></a><br>
 <sub>The SE-series light card — brightness dial + on/off, the Manual / Automatic selector, and the weekday-aware schedule editor (Period 1: M/W/F, 08:00–10:00, 50%, 15m sun-fade).</sub>
 
 </div>

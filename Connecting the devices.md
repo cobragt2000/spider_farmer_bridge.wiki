@@ -56,7 +56,7 @@ The add-on's **status page** lists every connected controller with its signal, l
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Hotspot_01.png" width="820"><br>
+<a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Hotspot_01.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Hotspot_01.png" width="820"></a><br>
 <sub>The add-on's status page — SSID, the DNS redirect, proxy state, and every joined controller with its signal, link speed &amp; lease (MACs redacted).</sub>
 
 </div>

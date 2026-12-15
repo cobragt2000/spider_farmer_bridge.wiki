@@ -44,7 +44,7 @@ After restarting, add the integration: **Settings → Devices & Services → Add
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_01.png" width="760"><br>
+<a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_01.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Integration_01.png" width="760"></a><br>
 <sub>A healthy install: the integration groups your controllers, strips and soil probes as devices under <b>Settings → Devices &amp; Services</b>.</sub>
 
 </div>

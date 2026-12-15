@@ -19,8 +19,8 @@
 
 <table>
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Grow_Alert_BP_01.png" width="380"><br><sub><b>General</b> — zone, sustained-for delay, re-notify, day/night sensor &amp; settle</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Grow_Alert_BP_02.png" width="380"><br><sub><b>Alert groups &amp; How to notify</b> — persistent, mobile, notify services &amp; TTS</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Grow_Alert_BP_01.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Grow_Alert_BP_01.png" width="380"></a><br><sub><b>General</b> — zone, sustained-for delay, re-notify, day/night sensor &amp; settle</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Grow_Alert_BP_02.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Grow_Alert_BP_02.png" width="380"></a><br><sub><b>Alert groups &amp; How to notify</b> — persistent, mobile, notify services &amp; TTS</sub></td>
 </tr>
 </table>
 

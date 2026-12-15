@@ -33,9 +33,9 @@ title: AI Climate Stats  # optional
 
 <table>
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_01.png" width="235"><br><sub><b>Combined</b> — overall confidence, samples/models, intake-air → tent deltas</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_04.png" width="235"><br><sub><b>Day</b> — the daytime regime, learned separately (lights on)</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_05.png" width="235"><br><sub><b>Night</b> — the night regime (lights off)</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_01.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_01.png" width="235"></a><br><sub><b>Combined</b> — overall confidence, samples/models, intake-air → tent deltas</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_04.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_04.png" width="235"></a><br><sub><b>Day</b> — the daytime regime, learned separately (lights on)</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_05.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_05.png" width="235"></a><br><sub><b>Night</b> — the night regime (lights off)</sub></td>
 </tr>
 </table>
 
@@ -56,9 +56,9 @@ title: AI Climate Stats  # optional
 
 <table>
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_02.png" width="250"><br><sub><b>Per-metric response models</b> — idle drift + each device's gain, forecast self-test, switch-on response</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_03.png" width="250"><br><sub><b>Cross-coupling grid</b> — each device's learned gain on Temp / Humidity / VPD</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_06.png" width="250"><br><sub><b>Learning data</b> — durable per-panel store, capture rate, coverage &amp; learning speed</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_02.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_02.png" width="250"></a><br><sub><b>Per-metric response models</b> — idle drift + each device's gain, forecast self-test, switch-on response</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_03.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_03.png" width="250"></a><br><sub><b>Cross-coupling grid</b> — each device's learned gain on Temp / Humidity / VPD</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_06.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_AI_06.png" width="250"></a><br><sub><b>Learning data</b> — durable per-panel store, capture rate, coverage &amp; learning speed</sub></td>
 </tr>
 </table>
 

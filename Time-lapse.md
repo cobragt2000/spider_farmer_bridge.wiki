@@ -35,8 +35,8 @@ storage_dir: /media/sf_timelapse/grow   # optional
 
 <table>
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_01.png" width="300"><br><sub><b>Live card</b> — latest frame, frame count + size, scrub/play bar &amp; Export MP4, env overlay on top</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_05.png" width="300"><br><sub><b>Captures land on the clock</b> — a 1-day lapse shows the exact next capture time</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_01.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_01.png" width="300"></a><br><sub><b>Live card</b> — latest frame, frame count + size, scrub/play bar &amp; Export MP4, env overlay on top</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_05.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_05.png" width="300"></a><br><sub><b>Captures land on the clock</b> — a 1-day lapse shows the exact next capture time</sub></td>
 </tr>
 </table>
 
@@ -55,9 +55,9 @@ storage_dir: /media/sf_timelapse/grow   # optional
 
 <table>
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_04.png" width="250"><br><sub><b>Overlay editor</b> — pick readings, text size &amp; colour, group or drag each, read-env panel</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_03.png" width="250"><br><sub><b>Placed independently</b> — each reading dragged to its own corner</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_02.png" width="250"><br><sub><b>Grouped</b> — all readings stacked in one block (bottom-right here)</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_04.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_04.png" width="250"></a><br><sub><b>Overlay editor</b> — pick readings, text size &amp; colour, group or drag each, read-env panel</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_03.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_03.png" width="250"></a><br><sub><b>Placed independently</b> — each reading dragged to its own corner</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_02.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Spider_TimeLapse_02.png" width="250"></a><br><sub><b>Grouped</b> — all readings stacked in one block (bottom-right here)</sub></td>
 </tr>
 </table>
 
