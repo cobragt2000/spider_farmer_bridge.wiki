@@ -48,18 +48,6 @@ Entities render only when they exist, so partial setups display cleanly: each of
 
 ---
 
-## Five bundled cards
-
-| Card | Description |
-|---|---|
-| **`custom:spider-farmer-card`** | The main tent card (below) |
-| **`custom:spider-light-card`** | A control card for an SE-series light |
-| **`custom:spider-timelapse-card`** | Turns any `camera.*` into a grow time-lapse with an optional live/burned env overlay and MP4 export |
-| **`custom:ppfd-3d-card`** | A 3D PPFD visualizer for the full Spider Farmer grow-light lineup, with plant placement and meter calibration |
-| **`custom:spider-ai-card`** | The **AI Climate Stats** card: the adaptive-climate learning view. Opt-in; observe-only |
-
----
-
 ## Main card tabs
 
 The main card (`custom:spider-farmer-card`) is a single tabbed card:

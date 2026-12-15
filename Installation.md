@@ -57,6 +57,18 @@ Copy `custom_components/sf/` from the [latest release](https://github.com/cobrag
 
 ---
 
+## Five bundled cards
+
+| Card | Description |
+|---|---|
+| **`custom:spider-farmer-card`** | The main tent card — see **[Dashboard Card](Dashboard%20Card)**. |
+| **`custom:spider-light-card`** | A control card for an SE-series light — see **[SE-series light card](SE-series%20Light%20Card)**. |
+| **`custom:spider-timelapse-card`** | Turns any `camera.*` into a grow time-lapse with an optional live/burned env overlay and MP4 export — see **[Time-lapse](Time-lapse)**. |
+| **`custom:ppfd-3d-card`** | A 3D PPFD visualizer for the full Spider Farmer grow-light lineup, with plant placement and meter calibration — see **[PPFD Visualizer](PPFD%20Visualizer)**. |
+| **`custom:spider-ai-card`** | The **AI Climate Stats** card: the adaptive-climate learning view. Opt-in; observe-only — see **[AI Climate](AI%20Climate)**. |
+
+---
+
 ## Next step
 
 Installing the integration alone won't surface any entities — you also need to **get your controllers' traffic to Home Assistant**. See **[Connecting the devices](Connecting%20the%20devices)** for four routing options.
