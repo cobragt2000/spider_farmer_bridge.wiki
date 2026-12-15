@@ -15,6 +15,17 @@
 > [!TIP]
 > **Quick Summary:** A ready-made irrigation blueprint — "Spider Farmer - Smart Irrigation". One blueprint waters one pot by its soil-moisture probe, only when the pot is really dry. Ships at `blueprints/automation/spider_farmer/smart_irrigation.yaml`; see the README for the import URL.
 
+<div align="center">
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Irrigation_BP_01.png" width="380"><br><sub><b>Pot</b> — probe, pump &amp; the moisture start level</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Irrigation_BP_02.png" width="380"><br><sub><b>Pulsing</b> — pulse length, soak, cap, longer first pulses &amp; the mode picker</sub></td>
+</tr>
+</table>
+
+</div>
+
 ---
 
 ## When it waters

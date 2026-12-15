@@ -15,6 +15,17 @@
 > [!TIP]
 > **Quick Summary:** A ready-made alerts blueprint — "Spider Farmer - Grow Alerts". One blueprint turns the bridge's sensors into grow-room alerts with no YAML. Ships at `blueprints/automation/spider_farmer/grow_alerts.yaml`; see the README for the import URL.
 
+<div align="center">
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Grow_Alert_BP_01.png" width="380"><br><sub><b>General</b> — zone, sustained-for delay, re-notify, day/night sensor &amp; settle</sub></td>
+<td align="center" valign="top"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Grow_Alert_BP_02.png" width="380"><br><sub><b>Alert groups &amp; How to notify</b> — persistent, mobile, notify services &amp; TTS</sub></td>
+</tr>
+</table>
+
+</div>
+
 ---
 
 ## What it alerts on

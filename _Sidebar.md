@@ -16,8 +16,8 @@
 - [SE-series light card](SE-series%20Light%20Card)
 - [Time-lapse card](Time-lapse)
 - [PPFD visualizer card](PPFD%20Visualizer)
-- [Alerts blueprint](Alerts%20Blueprint)
-- [Smart irrigation](Smart%20Irrigation)
+- [Grow Alerts blueprint](Alerts%20Blueprint)
+- [Smart Irrigation blueprint](Smart%20Irrigation)
 
 **📚 Reference**
 - [Entity ID scheme](Entity%20ID%20scheme)
