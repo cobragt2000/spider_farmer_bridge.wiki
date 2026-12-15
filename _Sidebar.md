@@ -12,10 +12,10 @@
 
 **🖥️ Using It**
 - [Dashboard card](Dashboard%20Card)
-- [AI Climate](AI%20Climate)
+- [AI Climate card](AI%20Climate)
 - [SE-series light card](SE-series%20Light%20Card)
-- [Time-lapse](Time-lapse)
-- [PPFD visualizer](PPFD%20Visualizer)
+- [Time-lapse card](Time-lapse)
+- [PPFD visualizer card](PPFD%20Visualizer)
 - [Alerts blueprint](Alerts%20Blueprint)
 - [Smart irrigation](Smart%20Irrigation)
 
