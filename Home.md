@@ -13,13 +13,13 @@
 </div>
 
 > [!TIP]
-> **Quick Summary:** It works by transparently proxying each device's own TLS connection to the Spider Farmer cloud: devices keep working in the SF app exactly as before, while every status frame passing through becomes live HA state and (optionally) HA can inject commands back. No cloud API, no MQTT broker, no polling the app.
+> **Quick Summary:** It works by transparently proxying each device's own TLS connection to the Spider Farmer cloud: devices keep working in the SF app exactly as before, while every status frame passing through becomes live HA state and (optionally) HA can inject commands back. Core control and monitoring are fully local — no account, no MQTT broker, no polling the app; an optional Spider Farmer account adds cloud extras (outlet names, firmware-update checks, planting-profile import).
 
 ---
 
 ## What it is
 
-Spider Farmer Bridge is a custom Home Assistant integration that transparently proxies each device's own TLS connection to the Spider Farmer cloud. Your devices keep working in the SF app exactly as before — but every status frame passing through becomes **live HA state**, and Home Assistant can (optionally) inject commands back. You get real entities for temperature, humidity, VPD, CO₂, PPFD, soil probes, lights, fans, blowers, the humidifier / dehumidifier / heater, power-strip outlets, and more — plus a rich dashboard card, an AI climate-learning layer, time-lapse capture, a ready-made alerts blueprint, a smart-irrigation blueprint, and optional Spider Farmer account sign-in to pull your app's outlet names and check for firmware updates.
+Spider Farmer Bridge is a custom Home Assistant integration that transparently proxies each device's own TLS connection to the Spider Farmer cloud. Your devices keep working in the SF app exactly as before — but every status frame passing through becomes **live HA state**, and Home Assistant can (optionally) inject commands back. You get real entities for temperature, humidity, VPD, CO₂, PPFD, soil probes, lights, fans, blowers, the humidifier / dehumidifier / heater, power-strip outlets, and more — plus a rich dashboard card, an AI climate-learning layer, time-lapse capture, a ready-made alerts blueprint, a smart-irrigation blueprint, and optional Spider Farmer account sign-in to pull your app's outlet names, check for firmware updates, and import your saved planting profiles.
 
 Because everything is local, it keeps working if the internet drops, and your data never leaves the house.
 
