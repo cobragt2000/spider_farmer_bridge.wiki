@@ -13,7 +13,7 @@
 </div>
 
 > [!TIP]
-> **Quick Summary:** The integration's own configuration options are accessed via Settings -> Devices & Services -> Spider Farmer Bridge -> Configure. That menu holds eight sections: **Settings** (all the global options), **Device mappings**, **Device accessories**, **Migrate device**, **Replace soil probe**, **Adaptive climate (AI)**, **Climate zones** and **Spider Farmer account**. A few things — external sensor sources, smart control loops and per-card display options — are set from the dashboard card or services instead.
+> **Quick Summary:** The integration's own configuration options are accessed via Settings -> Devices & Services -> Spider Farmer Bridge -> Configure. That menu holds **Settings** (all the global options), **Device mappings**, **Device accessories**, **Migrate device**, **Replace soil probe**, **Adaptive climate (AI)**, **Climate zones**, and a set of **Spider Farmer account** actions — sign in (with a password or a one-time code), create an account, and change or reset your password. A few things — external sensor sources, smart control loops and per-card display options — are set from the dashboard card or services instead.
 
 ## The Configure menu
 
@@ -28,7 +28,10 @@ Open it from **Settings -> Devices & Services -> Spider Farmer Bridge -> Configu
 | **Replace soil probe** | Swap a soil probe while keeping its slot, entity IDs and history. |
 | **Adaptive climate (AI)** | Choose which panels are learned, per panel. |
 | **Climate zones** | Group a panel with external Home Assistant devices and give each a role. |
-| **Spider Farmer account** | Sign in to pull custom outlet names, enable firmware-update checks, import planting profiles. |
+| **Spider Farmer account** | Sign in — with your password or a one-time email code — to pull custom outlet names, enable firmware-update checks, and import planting profiles. |
+| **Create a Spider Farmer account** | Make a brand-new account with an email and password (verification code sent by email). |
+| **Change account password** | Change an account's password using its current password. |
+| **Reset a forgotten password** | Reset an account's password with a code emailed to you. |
 
 <div align="center">
 
@@ -79,13 +82,40 @@ Group a panel with external Home Assistant devices — third-party smart plugs r
 
 ### Spider Farmer account
 
-Sign in with your account email and a one-time login code to:
+All account options are limited to Home Assistant administrators.
 
-- pull the custom outlet names you set in the Spider Farmer app into Home Assistant;
-- enable firmware-update checks;
-- import your saved planting profiles (admins).
+#### Signing in
 
-A name you set yourself in Home Assistant always wins. Only Spider Farmer accounts (email + one-time code) work; "Sign in with Google" accounts are not supported, because that sign-in is tied to the Spider Farmer app.
+Enter the email address for your Spider Farmer account, then do one of the following:
+
+- Type your password to sign in right away.
+- Leave the password blank to receive a one-time code by email instead.
+
+Both ways work — pick whichever suits you.
+
+#### What signing in gets you
+
+- Your custom outlet names from the Spider Farmer app are pulled into Home Assistant.
+- Firmware-update checks are enabled.
+- Your saved planting profiles are imported.
+
+If you rename an outlet yourself in Home Assistant, that name always wins over the name from the app.
+
+#### Other account options
+
+The Configure menu also includes:
+
+- **Create a Spider Farmer account** — set up a brand-new account with an email and password. Spider Farmer emails you a verification code to confirm it. A new account has no devices yet; add devices in the Spider Farmer app.
+- **Change account password** — provide the account email, your current password, and a new password.
+- **Reset a forgotten password** — enter the account email, receive a reset code by email, then set a new password.
+
+#### About your password
+
+Your password is only used for that one sign-in or change request. It is never stored in Home Assistant and never written to the log.
+
+#### "Sign in with Google"
+
+Only Spider Farmer accounts work here — that means an email with a password, or a one-time code. The app's **Sign in with Google** button is not supported, because that sign-in is tied to the Spider Farmer phone app. You can still use a Gmail *address* as your account email — that's just a normal email-and-password account.
 
 ## Settings form
 

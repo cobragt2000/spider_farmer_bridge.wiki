@@ -58,8 +58,8 @@ Firmware updates can change the protocol. Check **[Firmware compatibility](Firmw
 
 ### Can't sign in to the Spider Farmer account (or cloud features missing)
 
-1. Cloud sign-in (**Configure → Spider Farmer account**) requires a Spider Farmer email account — accounts that sign in with Google are not supported.
-2. A one-time login code is emailed to your account address.
+1. Cloud sign-in (**Configure → Spider Farmer account**) requires a Spider Farmer email account — the app's "Sign in with Google" button is not supported.
+2. Sign in with your account password, or leave the password blank to have a one-time login code emailed to your account address.
 3. The cloud features — pulling app outlet names and firmware-update checks — only work while signed in.
 4. If the session stops working (for example after another login elsewhere invalidates it), sign in again under **Configure → Spider Farmer account** in [Configuration](Configuration).
 

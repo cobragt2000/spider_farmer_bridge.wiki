@@ -39,7 +39,7 @@
 
 Signing in to your Spider Farmer account (see the [Configuration](Configuration) page) enables firmware-update checks: each controller then gets a standard Home Assistant **Update** entity — shown under **Settings -> Updates** and on the device page — that reports when the Spider Farmer cloud offers newer firmware for it. The installed version is read from the controller itself; the latest version comes from the Spider Farmer cloud.
 
-This is report-only: it tells you an update exists but never downloads or installs firmware — install from the Spider Farmer app, and heed the update caution above (or use the hotspot add-on's **`block_updates`** option to hold a controller on its current firmware). Cloud sign-in needs a Spider Farmer account (email + a one-time login code); accounts that sign in with Google are not supported.
+This is report-only: it tells you an update exists but never downloads or installs firmware — install from the Spider Farmer app, and heed the update caution above (or use the hotspot add-on's **`block_updates`** option to hold a controller on its current firmware). Cloud sign-in needs a Spider Farmer account (email with a password or a one-time code); the app's "Sign in with Google" button is not supported.
 
 ---
 
