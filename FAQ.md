@@ -29,7 +29,7 @@
 
 ### How many entities does a typical setup create?
 
-A full setup with 3 panels, 2 power strips, SE lights, and soil probes can create **300+ entities**. See **[Entity ID scheme](Entity%20ID%20scheme)** for the naming convention.
+A full setup with 1 panel, 2 power strips, SE lights, and soil probes can create **300+ entities**. See **[Entity ID scheme](Entity%20ID%20scheme)** for the naming convention.
 
 ### Can I control devices from HA?
 
