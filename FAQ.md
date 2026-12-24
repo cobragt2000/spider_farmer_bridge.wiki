@@ -81,7 +81,7 @@ See **[Firmware compatibility](Firmware%20Compatibility)** for verified versions
 
 ### Does it tell me when firmware updates are available?
 
-**Yes, while signed in to your Spider Farmer account.** Each controller gets a standard Home Assistant Update entity (under **Settings → Updates** and on the device page) that reports when newer firmware is available. It is report-only — firmware is installed from the Spider Farmer app. See **[Firmware compatibility](Firmware%20Compatibility)**.
+**Yes, while signed in to your Spider Farmer account.** Each controller gets a standard Home Assistant Update entity on its device page, and from version 4.4.10 a notice also appears on Home Assistant's main **Settings** page when newer firmware is available, with no automation needed. It is report-only — firmware is installed from the Spider Farmer app. See **[Firmware compatibility](Firmware%20Compatibility)**.
 
 ---
 
