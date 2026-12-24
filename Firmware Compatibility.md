@@ -21,11 +21,11 @@
 
 | Device | Hardware rev | Current firmware | Older known firmware |
 |---|:---:|:---:|:---:|
-| **Display controller** (DP-series, e.g. the panel controllers) | 2.x | **3.20** | 3.14 |
-| **Power Strip AC5** | S-ZC5 | **3.14** | — |
-| **Power Strip AC10** | S-ZC10 | **3.14** | — |
+| **Display controller** (DP-series, e.g. the panel controllers) | 2.x | **3.23** | 3.20, 3.14 |
+| **Power Strip AC5** | S-ZC5 | **3.23** | 3.14 |
+| **Power Strip AC10** | S-ZC10 | **3.23** | 3.14, 3.12 |
 | **SE-series light** (SE 4500) | S-TG-A | **1.7** | — |
-| **S-Station** (single outlet) | US-110 | **1.12** | 1.9 |
+| **S-Station** (single outlet) | US-110 | **1.13** | 1.12, 1.9 |
 
 > [!WARNING]
 > **Be cautious about updating firmware.** The bridge is validated against the versions in the table above. Device firmware updates can change the protocol in ways that break tile state, hide accessories, or stop a device from being controlled — and the device firmware generally **can't be rolled back**. Before you let a device update its firmware, check this table for the known-working version. If a device is offering a newer firmware that isn't listed here as verified, hold off and first [open a GitHub request](https://github.com/cobragt2000/spider_farmer_bridge/issues) with the device model and the new firmware version, so support can be confirmed (or added) before you commit to the upgrade.
