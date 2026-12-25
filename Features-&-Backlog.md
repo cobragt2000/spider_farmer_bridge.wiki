@@ -19,6 +19,13 @@
 
 ## 📦 Integration Backlog
 
+### 📶 Bluetooth
+
+| Feature | Status | Notes |
+|---|---|---|
+| **Bluetooth backup connection** | ✅ Shipped | When a device loses its Wi-Fi, Bluetooth takes over until the Wi-Fi is back. Off by default. See [[Bluetooth]]. |
+| **Adding devices without the Spider Farmer app** | ✅ Shipped | New controllers nearby show up under Discovered and can be added with your Wi-Fi, or over Bluetooth only. Tried so far on the display panel; reports from other devices are welcome. |
+
 ### 🔬 Firmware & OTA
 
 | Feature | Status | Notes |
