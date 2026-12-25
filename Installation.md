@@ -57,7 +57,7 @@ Copy `custom_components/sf/` from the [latest release](https://github.com/cobrag
 
 ---
 
-## Five bundled cards
+## Six bundled cards
 
 | Card | Description |
 |---|---|
@@ -65,6 +65,7 @@ Copy `custom_components/sf/` from the [latest release](https://github.com/cobrag
 | **`custom:spider-light-card`** | A control card for an SE-series light — see **[SE-series light card](SE-series%20Light%20Card)**. |
 | **`custom:spider-timelapse-card`** | Turns any `camera.*` into a grow time-lapse with an optional live/burned env overlay and MP4 export — see **[Time-lapse](Time-lapse)**. |
 | **`custom:ppfd-3d-card`** | A 3D PPFD visualizer for the full Spider Farmer grow-light lineup, with plant placement and meter calibration — see **[PPFD Visualizer](PPFD%20Visualizer)**. |
+| **`custom:spider-tent-3d-card`** | Your own tent in 3D, live: lights, fans, climate gear, soil probes, strips and watering. View only; also a tab of the main card — see **[Tent in 3D](Tent%20in%203D)**. |
 | **`custom:spider-ai-card`** | The **AI Climate Stats** card: the adaptive-climate learning view. Opt-in; observe-only — see **[AI Climate](AI%20Climate)**. |
 
 ---

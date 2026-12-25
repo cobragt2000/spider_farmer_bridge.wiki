@@ -13,7 +13,7 @@
 </div>
 
 > [!TIP]
-> **Quick Summary:** The integration ships **five bundled Lovelace cards** that install and auto-register automatically — no Marketplace install and no manual Lovelace resource entry. The served URLs carry the integration version, so browsers refetch the cards on each release automatically.
+> **Quick Summary:** The integration ships **six bundled Lovelace cards** that install and auto-register automatically — no Marketplace install and no manual Lovelace resource entry. The served URLs carry the integration version, so browsers refetch the cards on each release automatically.
 
 ---
 
@@ -28,7 +28,7 @@ type: custom:spider-farmer-card
 panel: dp1                   # the display panel's slot (sf_dp1_*)
 outlets: [dp1, ac5, ac10]    # slots whose outlet modes to show on the Outlets tab (optional)
 title: Grow Tent             # optional
-default_tab: overview        # optional: "overview" (default), "environment", "outlets", "calibration", "alerts", or "log"
+default_tab: overview        # optional: "overview" (default), "environment", "outlets", "calibration", "alerts", "log", or "3d"
 ```
 
 Entities render only when they exist, so partial setups display cleanly: each of the Environment, Outlets, and Calibration tabs appears only when that panel actually has the matching entities. The card element is loaded globally by the integration, but has no effect until you add it to a dashboard.
@@ -56,8 +56,9 @@ The main card (`custom:spider-farmer-card`) is a single tabbed card:
 |---|---|
 | **Overview** | Environment parameter tiles (Air Temp, Humidity, VPD, CO2, PPFD, Soil Temp/Moisture/EC) plus light / fan / blower / climate controls. The Soil Temp / Moisture / EC tiles are the panel-wide averages — click one to expand a per-probe breakdown of that reading. |
 | **Environment** | Day/night targets and dead zones for Temp, Humidity, and CO2, plus the day-cycle start/stop times. |
-| **Outlets** | Per-outlet mode configuration for the strips nested under this panel. An outlet in **Time Slot** mode gets a full multi-slot, weekday-aware schedule editor (add/remove up to 12 slots, per-day picker, start/stop times). |
+| **Outlets** | Per-outlet mode configuration for the strips nested under this panel. An outlet in **Time Slot** mode gets a full multi-slot, weekday-aware schedule editor (add/remove up to 12 slots, per-day picker, start/stop times). **Substrate Heating** (AC5 / AC10, firmware 3.23) and **Heating Pad** and **Fan** (S-Station, firmware 1.13) are offered when the device's firmware has them. |
 | **Calibration** | Editable sensor calibration mirroring the SF app: air offsets (Air Temp, Humidity, PPFD, CO2) and per-probe soil offsets (Temp, Moisture, EC) plus a substrate-type picker on Pro probes. Editing a value writes it straight back to the controller. |
+| **3D** | Your own tent in 3D, live. Off by default: turn it on under **Settings → Devices → Show 3D tab**. See **[Tent in 3D](Tent%20in%203D)**. |
 | **Alerts** | Editable alarm thresholds, mirroring the app's Alarm Settings: Climate (Air Temp, Humidity, VPD, CO2, PPFD), Substrate (Soil Temp, WC, Soil EC), and Other Device flags. Each has an enable toggle and Max/Min limits; edits are staged and written together with Save. |
 | **Log** | The app's Notification screen: decoded alarm history with raised (red) / restored (green) markers, Device and Type filters, and a date picker that defaults to the current day. Shows that day's entries, newest first (capped at ten rows, scroll for the rest). Appears once the controller's Alarms sensor has data. |
 

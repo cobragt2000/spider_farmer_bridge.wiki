@@ -16,6 +16,8 @@
 - [SE-series light card](SE-series%20Light%20Card)
 - [Time-lapse card](Time-lapse)
 - [PPFD visualizer card](PPFD%20Visualizer)
+- [Tent in 3D card](Tent%20in%203D)
+- [Tent in 3D: accessories](Tent%20in%203D%20Accessories)
 - [Grow Alerts blueprint](Alerts%20Blueprint)
 - [Smart Irrigation blueprint](Smart%20Irrigation)
 

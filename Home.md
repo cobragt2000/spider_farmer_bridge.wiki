@@ -63,6 +63,7 @@ See **[Firmware compatibility](Firmware%20Compatibility)** for verified versions
 | | [Smart Irrigation](Smart%20Irrigation) | |
 | | [Time-lapse](Time-lapse) | |
 | | [PPFD visualizer](PPFD%20Visualizer) | |
+| | [Tent in 3D](Tent%20in%203D) | |
 
 ---
 

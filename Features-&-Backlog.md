@@ -30,13 +30,14 @@
 
 | Feature | Status | Notes |
 |---|---|---|
-| **Adaptive (AI) climate control** | 🔵 Backlogged | Numeric learned controller runs the loop; local LLM (Ollama) is optional advisor. Phases P0–P4. Full spec in [[AI Climate]]. |
+| **Adaptive (AI) climate control** | 🟡 Partial | **Shipped, observe-only:** learning per panel, and VPD control that works out from your target VPD which devices it would run and shows it live on the card's Control tab. It follows your grow plan or Environment targets. **Still to come:** letting it switch devices. The *Allow AI to control devices* switch is in place but has no effect yet. See [[AI Climate]]. |
 
 ### 🔌 Cloud & Entity Management
 
 | Feature | Status | Notes |
 |---|---|---|
-| **Cloud outlet names + templates** | 🟡 Partial | Outlet-name pull **shipped** — sign in under Configure → Spider Farmer account to pull the app's custom outlet names (your Home Assistant names always win). Cloud planting-plan 'templates' still backlogged. |
+| **Cloud outlet names** | ✅ Shipped | Sign in under Configure → Spider Farmer account to pull the app's custom outlet names (your Home Assistant names always win). |
+| **Cloud planting templates** | ✅ Shipped | The plan template picker lists the templates saved in your Spider Farmer account and Spider Farmer's own presets, and opens one in the plan editor. **Save to account** copies one of your Home Assistant templates to your Spider Farmer account, so the app can use it too; a template with several stages is saved as one template per stage, and existing ones are never replaced. Administrators only. |
 | **Entity-list cleanup** | 🔵 Backlogged | Fold read-only sensors into parent attributes. ~280 of 381 entities are controls (must stay). |
 | **SE light device nesting** | 🔵 Backlogged | SE lights sit top-level, not nested under host panel. Preferred: manual "host panel" assignment via config option. |
 
@@ -71,7 +72,7 @@
 
 ## 📚 Shipped Cards
 
-The integration ships **five bundled Lovelace cards**:
+The integration ships **six bundled Lovelace cards**:
 
 | Card | Description |
 |---|---|
@@ -79,6 +80,7 @@ The integration ships **five bundled Lovelace cards**:
 | **`custom:spider-light-card`** | A control card for an SE-series light |
 | **`custom:spider-timelapse-card`** | Turns any `camera.*` into a grow time-lapse with an optional live/burned env overlay and MP4 export |
 | **`custom:ppfd-3d-card`** | A 3D PPFD visualizer for the full Spider Farmer grow-light lineup, with plant placement and meter calibration |
+| **`custom:spider-tent-3d-card`** | Your own tent in 3D, live: lights, fans, climate gear, soil probes, strips and watering. View only; also a tab of the main card |
 | **`custom:spider-ai-card`** | The **AI Climate Stats** card: the adaptive-climate learning view. Opt-in; observe-only |
 
 ---

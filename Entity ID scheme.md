@@ -54,7 +54,7 @@ The pattern is:
 | `fan.sf_dp1_fan` | fan |
 | `fan.sf_dp1_blower` | exhaust blower |
 | `switch.sf_ac10_outlet_3` | AC10 strip, outlet 3 |
-| `select.sf_ac10_outlet_3_mode` | outlet 3 mode: Manual / Time Slot / Cycle / Temperature / Humidity / CO2 / Drip Irrigation |
+| `select.sf_ac10_outlet_3_mode` | outlet 3 mode: Manual / Time Slot / Cycle / Temperature / Humidity / CO2 / Drip Irrigation / Substrate Heating / Auto Refill (the last two need firmware 3.23) |
 | `sensor.sf_dp1_soil2_moisture` | probe 2 on Display Panel 1 |
 | `sensor.sf_dp1_soil2_temperature` | probe 2 temperature on Display Panel 1 |
 | `sensor.sf_dp1_soil2_ec` | probe 2 electrical conductivity on Display Panel 1 |
