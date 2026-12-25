@@ -21,6 +21,9 @@
 
 To use Bluetooth with this integration, you need Home Assistant's **Bluetooth** integration set up with something that can connect to devices within range of your gear — either a built-in or USB Bluetooth adapter, or a Bluetooth proxy that allows active connections. The bridge shares the connection with everything else in Home Assistant. Without Bluetooth, nothing changes and the integration works just fine over Wi-Fi alone.
 
+> [!WARNING]
+> **Home Assistant in a virtual machine with a USB Bluetooth stick?** Use a Bluetooth proxy instead. On one VMware system the stick stopped responding while a device was connected: all Zigbee devices dropped out, and once the whole virtual machine crashed.
+
 Before you start adding devices over Bluetooth, make sure:
 
 - The bridge is already set up in Home Assistant.
@@ -79,7 +82,7 @@ A device that Home Assistant already knows about will not appear under **Discove
 
 You can turn on a backup so that devices keep working even when their Wi-Fi drops. Go to **Configure → Settings** and tick **"Use Bluetooth when Wi-Fi is down"** near the top, then press **Submit**. This switch is off by default.
 
-When it is on, any device that has been without its Wi-Fi connection for a minute will be connected over Bluetooth instead. It keeps reporting data and taking commands. When its Wi-Fi comes back, it switches over by itself. Meanwhile the cards show a blue Bluetooth sign in their header; with the connection info on, the tent card shows blue signal bars: how strong Bluetooth was when the device connected.
+When it is on, any device that has been without its Wi-Fi connection for a minute (after a restart of Home Assistant: about four minutes) will be connected over Bluetooth instead. It keeps reporting data and taking commands. When its Wi-Fi comes back, it switches over by itself. Meanwhile the cards show a blue Bluetooth sign in their header; with the connection info on, the tent card also shows blue signal bars: how strong Bluetooth was when the device connected.
 
 Note: without a Bluetooth adapter or proxy available to Home Assistant, this switch cannot be turned on. Also, while the backup connection is in use, the Spider Farmer app will not be able to reach that device over Bluetooth, since a device only accepts one Bluetooth connection at a time.
 
@@ -115,7 +118,7 @@ After a Home Assistant restart the device is connected again by itself. This doe
 
 - **Device not found:** Close the Spider Farmer app first. It holds the only Bluetooth connection a device accepts.
 - **Device does not join even though the Wi-Fi details are correct:** Restart the device and try again.
-- **Zigbee devices drop out when Bluetooth connects:** A USB Bluetooth stick and a Zigbee stick on the same USB hub can disturb each other, seen on a VMware virtual machine. Use a Bluetooth proxy instead of the stick, or turn the backup connection off.
+- **Zigbee devices drop out, or Home Assistant crashes, when Bluetooth connects:** Seen on a VMware virtual machine where a USB Bluetooth stick shared a virtual USB controller with a Zigbee stick. Use a Bluetooth proxy instead of the stick, or turn the Bluetooth connections off.
 - **Bridge is not reached after joining:** Check that this Wi-Fi network redirects the devices to the bridge (see [Connecting the devices](Connecting%20the%20devices)).
 
 ---
