@@ -48,7 +48,7 @@ Discovered works even without the backup connection switch turned on.
 <table>
 <tr>
 <td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Bluetooth_01.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Bluetooth_01.png" width="250"></a><br><sub><b>Discovered</b> — a controller that is new to Home Assistant</sub></td>
-<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Bluetooth_02.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Bluetooth_02.png" width="330"></a><br><sub><b>Add</b> — the Wi-Fi name and password, nothing else</sub></td>
+<td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Bluetooth_02.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Bluetooth_02.png" width="330"></a><br><sub><b>Add</b> — enter your Wi-Fi, or choose Bluetooth only</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top"><a href="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Bluetooth_03.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/cobragt2000/spider_farmer_bridge/main/docs/images/Bluetooth_03.png" width="330"></a><br><sub><b>Done</b> — it joined and reached the bridge</sub></td>
@@ -79,7 +79,7 @@ A device that Home Assistant already knows about will not appear under **Discove
 
 You can turn on a backup so that devices keep working even when their Wi-Fi drops. Go to **Configure → Settings** and tick **"Use Bluetooth when Wi-Fi is down"** near the top, then press **Submit**. This switch is off by default.
 
-When it is on, any device that has been without its Wi-Fi connection for a minute will be connected over Bluetooth instead. It keeps reporting data and taking commands. When its Wi-Fi comes back, it switches over by itself. Meanwhile the cards show a blue Bluetooth sign in their header.
+When it is on, any device that has been without its Wi-Fi connection for a minute will be connected over Bluetooth instead. It keeps reporting data and taking commands. When its Wi-Fi comes back, it switches over by itself. Meanwhile the cards show a blue Bluetooth sign in their header; with the connection info on, the tent card shows blue signal bars: how strong Bluetooth was when the device connected.
 
 Note: without a Bluetooth adapter or proxy available to Home Assistant, this switch cannot be turned on. Also, while the backup connection is in use, the Spider Farmer app will not be able to reach that device over Bluetooth, since a device only accepts one Bluetooth connection at a time.
 
@@ -95,10 +95,27 @@ Note: without a Bluetooth adapter or proxy available to Home Assistant, this swi
 
 ---
 
+## Bluetooth only, without Wi-Fi
+
+Home Assistant can use a controller over Bluetooth alone, like the Spider Farmer app does. It needs no Wi-Fi, no router changes and no internet. This also works for a brand-new device.
+
+1. Press **Add** on the controller under **Discovered**, or open **Configure → Add a device over Bluetooth**.
+2. Switch on **Bluetooth only, without Wi-Fi** and leave the Wi-Fi fields empty.
+3. Press **Submit**. The entities appear within a minute after the connection is made.
+
+After a Home Assistant restart the device is connected again by itself. This does not depend on the backup connection switch.
+
+- **Stay within range.** An adapter or proxy has to stay close enough to the device all the time.
+- **Plan for a few devices only.** One adapter or proxy can hold just a few connections at a time, so Wi-Fi is the better choice for a larger setup.
+- **To change to Wi-Fi later,** open **Configure → Add a device over Bluetooth** again and enter the Wi-Fi.
+
+---
+
 ## If something does not work
 
 - **Device not found:** Close the Spider Farmer app first. It holds the only Bluetooth connection a device accepts.
 - **Device does not join even though the Wi-Fi details are correct:** Restart the device and try again.
+- **Zigbee devices drop out when Bluetooth connects:** A USB Bluetooth stick and a Zigbee stick on the same USB hub can disturb each other, seen on a VMware virtual machine. Use a Bluetooth proxy instead of the stick, or turn the backup connection off.
 - **Bridge is not reached after joining:** Check that this Wi-Fi network redirects the devices to the bridge (see [Connecting the devices](Connecting%20the%20devices)).
 
 ---

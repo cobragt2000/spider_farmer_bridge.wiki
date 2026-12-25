@@ -2,7 +2,7 @@
 
 # 📡 Connecting the Devices
 
-**Route your Spider Farmer controllers' traffic to Home Assistant — four paths.**
+**Route your Spider Farmer controllers' traffic to Home Assistant — four paths, plus Bluetooth.**
 
 [![Home](https://img.shields.io/badge/🏠_Home-2ea44f?style=for-the-badge)](Home)
 [![Installation](https://img.shields.io/badge/⚙️_Install-0969da?style=for-the-badge)](Installation)
@@ -13,7 +13,7 @@
 </div>
 
 > [!TIP]
-> **Quick Summary:** Four paths to route device traffic to HA: (A) Wi-Fi Hotspot add-on — easiest, no router config needed, (B) Router NAT redirect — for advanced users with compatible routers, (C) OpenWrt / travel-router — portable option, (D) AdGuard Home DNS rewrite — HA add-on does the DNS rewrite, no extra hardware (needs the proxy on 8883). All four use the same proxy and DNS override mechanism.
+> **Quick Summary:** Four paths to route device traffic to HA: (A) Wi-Fi Hotspot add-on — easiest, no router config needed, (B) Router NAT redirect — for advanced users with compatible routers, (C) OpenWrt / travel-router — portable option, (D) AdGuard Home DNS rewrite — HA add-on does the DNS rewrite, no extra hardware (needs the proxy on 8883). All four use the same proxy and DNS override mechanism. (E) Bluetooth only works without any Wi-Fi.
 
 ---
 
@@ -113,6 +113,12 @@ For routers that can't do NAT redirects or per-host DNS overrides (many ISP-supp
 
 ---
 
+## Option E — Bluetooth only
+
+Home Assistant can use a controller over Bluetooth alone, like the Spider Farmer app does: no Wi-Fi, no router changes, no internet. Add the controller under **Discovered** and switch on **Bluetooth only, without Wi-Fi**. Requirements, steps and limits: [Bluetooth](Bluetooth).
+
+---
+
 ## Symptom decoder
 
 Run `tcpdump -i any -n port 8883 or port 8000` on the HA host while a controller retries — where it gets stuck tells you what to fix:
@@ -133,6 +139,7 @@ Run `tcpdump -i any -n port 8883 or port 8000` on the HA host while a controller
 | **B — Router redirect** | ✅ Yes | Compatible router | Existing router with NAT/DNS support |
 | **C — Travel router** | ✅ Yes (on travel router) | OpenWrt/travel router | Portable, multi-host setups |
 | **D — AdGuard DNS rewrite** | ✅ DHCP custom DNS only | ❌ None (HA add-on) | ISP routers that can't NAT or override DNS (proxy on 8883, no Mosquitto) |
+| **E — Bluetooth only** | ❌ No | Bluetooth adapter or proxy near the device | A few devices close to Home Assistant or a proxy |
 
 ---
 
