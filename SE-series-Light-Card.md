@@ -43,7 +43,7 @@ accent: "#ff8800"   # optional accent colour
 
 - **Circular brightness dial** with an on/off toggle
 - **Brightness slider**
-- **Manual / Automatic mode selector**
+- **Manual / Automatic / Linked mode selector**
 - **Schedule editor** (in Automatic mode) — full multi-period, weekday-aware
   - Add or remove time periods
   - Each has a per-day picker, start/stop times, brightness, and sunrise/sunset fade

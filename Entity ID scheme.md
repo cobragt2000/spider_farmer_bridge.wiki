@@ -25,7 +25,7 @@ The pattern is:
 <domain>.sf_<slot>_<field>
 ```
 
-- `<domain>` is the Home Assistant domain: `sensor`, `binary_sensor`, `switch`, `select`, `number`, `text`, `light`, `fan`, `button`.
+- `<domain>` is the Home Assistant domain: `sensor`, `binary_sensor`, `switch`, `select`, `number`, `text`, `light`, `fan`, `button`, `update`.
 - `sf` is the integration's fixed prefix.
 - `<slot>` is the logical slot assigned first-seen and persisted.
 - `<field>` is the role suffix for that entity.
@@ -36,6 +36,7 @@ The pattern is:
 
 - Display Panels / controllers: `dp1`, `dp2`, ...
 - AC5 / AC10 power strips: `ac5`, `ac10`
+- S-Station: `st1`, ...
 - Soil probes: `soil1`, `soil2`, ... (scoped per controller, so `sf_dp1_soil1` and `sf_dp2_soil1` are different probes)
 - SE-series standalone light: its own slot, `se1`, ...
 
@@ -60,10 +61,10 @@ The pattern is:
 | `sensor.sf_dp1_soil2_ec` | probe 2 electrical conductivity on Display Panel 1 |
 | `sensor.sf_dp1_soil_avg_moisture` | per-device soil average across all probes on dp1 |
 | `sensor.sf_se1_schedule` | SE light decoded schedule: period count as state, periods list as an attribute |
-| `sensor.sf_dp1_fw_version` | controller firmware |
-| `sensor.sf_dp1_hw_version` | controller hardware revision |
+| `sensor.sf_dp1_firmware_version` | controller firmware |
+| `sensor.sf_dp1_hardware_version` | controller hardware revision |
 | `sensor.sf_dp1_uptime` | controller uptime |
-| `sensor.sf_dp1_wifi_rssi` | Wi-Fi RSSI in dBm |
+| `sensor.sf_dp1_wifi_signal` | Wi-Fi RSSI in dBm |
 | `button.sf_dp1_reboot` | reboots the controller |
 | `sensor.sf_dp1_ai_confidence` | adaptive-climate learning confidence, 0-100 % |
 | `number.sf_dp1_env_temp_day` | an environment day/night target |
@@ -94,7 +95,7 @@ The pattern is:
 - **Unique IDs are MAC / serial-based underneath:** Editing a slot never touches a device's identity or its history.
 - **Slots (soil probes included) are editable in Configure -> Device mappings:** History follows the slot.
 - **Evidence-based:** An entity appears only when the controller actually reports the matching block or field, so a partial setup shows exactly what it has and nothing more.
-- **Where an accessory has both a read-only value sensor and a settable control for the same quantity**, the control's display name is suffixed `(set)` so the two are distinguishable in pickers. Both share the same field slug, so their entity IDs are unchanged — only the display name differs.
+- **Where an accessory has both a read-only value sensor and a settable control for the same quantity**, the control's display name is suffixed `(set)` so the two are distinguishable in pickers. Both share the same field slug, so their entity IDs differ only in the domain. Mode controls are the exception: their IDs end in `_mode_set`, e.g. `select.sf_dp1_blower_mode_set`.
 
 ---
 

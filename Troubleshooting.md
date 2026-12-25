@@ -13,7 +13,7 @@
 </div>
 
 > [!TIP]
-> **Quick Summary:** Most setup problems are traffic-routing related. Check Wi-Fi signal strength, verify device control is enabled, and review the integration logs. The WiFi Signal sensor (`sensor.sf_<panel>_wifi_rssi`) shows current RSSI in dBm.
+> **Quick Summary:** Most setup problems are traffic-routing related. Check Wi-Fi signal strength, verify device control is enabled, and review the integration logs. The WiFi Signal sensor (`sensor.sf_<panel>_wifi_signal`) shows current RSSI in dBm.
 
 ---
 
@@ -25,7 +25,7 @@ This is **expected**. The proxy relays to the real cloud, so the SF app may show
 
 ### Entities appear but don't update
 
-Check that the controller's Wi-Fi signal is strong enough. Weak signals cause dropped connections and stale data. The **WiFi Signal** sensor (`sensor.sf_<panel>_wifi_rssi`) shows current RSSI in dBm.
+Check that the controller's Wi-Fi signal is strong enough. Weak signals cause dropped connections and stale data. The **WiFi Signal** sensor (`sensor.sf_<panel>_wifi_signal`) shows current RSSI in dBm.
 
 ### Device control doesn't work
 
@@ -33,8 +33,8 @@ Make sure **Allow device control** is enabled in **Configure → Settings**. Wit
 
 ### AI Climate learning isn't starting
 
-1. Verify **Adaptive climate (AI)** is enabled in settings.
-2. Ensure **Allow device control** is on (AI learning depends on it).
+1. Check that **Enable adaptive climate (AI)** is on under **Configure → Settings**.
+2. If you picked controllers under **Adaptive climate panels**, check that this panel is one of them.
 3. Check that the panel reports humidity (required for learning).
 4. Wait — the model needs several device on/off cycles before showing meaningful confidence.
 

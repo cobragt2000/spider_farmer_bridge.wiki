@@ -50,7 +50,7 @@ The **Spider Farmer Hotspot** add-on (shipped from this same repo) turns your HA
 
 1. Add this repo to the **Add-on Store**: **Settings → Add-ons → Add-on Store → ⋮ → Repositories** → the same repo URL you used in Marketplace. (HA installs *integrations* and *add-ons* from separate stores, so you add the URL in both — same repo.)
 2. Install the **Spider Farmer Hotspot** add-on, set an **SSID / password**, and start it.
-3. Pair each controller to the hotspot with the Spider Farmer app (hold the controller's mode button ~5 s to enter pairing).
+3. Pair each controller to the hotspot with the Spider Farmer app (hold the controller's mode button ~5 s to enter pairing), or without the app [over Bluetooth](Bluetooth).
 
 The add-on's **status page** lists every connected controller with its signal, link speed, and lease, so you can confirm the gear joined at a glance. Full steps are in the add-on's `DOCS.md`.
 

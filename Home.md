@@ -60,7 +60,7 @@ See **[Firmware compatibility](Firmware%20Compatibility)** for verified versions
 | [Connecting the devices](Connecting%20the%20devices) | [AI Climate](AI%20Climate) | [Firmware compatibility](Firmware%20Compatibility) |
 | [Configuration](Configuration) | [SE-series light card](SE-series%20Light%20Card) | [Supported lights](Supported%20Lights) |
 | [Troubleshooting](Troubleshooting) | [Alerts blueprint](Alerts%20Blueprint) | [FAQ](FAQ) |
-| | [Smart Irrigation](Smart%20Irrigation) | |
+| [Bluetooth](Bluetooth) | [Smart Irrigation](Smart%20Irrigation) | |
 | | [Time-lapse](Time-lapse) | |
 | | [PPFD visualizer](PPFD%20Visualizer) | |
 | | [Tent in 3D](Tent%20in%203D) | |

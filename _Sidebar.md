@@ -7,6 +7,7 @@
 **🚀 Getting Started**
 - [Installation](Installation)
 - [Connecting the devices](Connecting%20the%20devices)
+- [Bluetooth](Bluetooth)
 - [Configuration](Configuration)
 - [Troubleshooting](Troubleshooting)
 

@@ -19,7 +19,7 @@
 
 ## Requirements
 
-- **Home Assistant 2024.x or newer.**
+- **Home Assistant 2025.1 or newer.**
 - **One way to route the devices' cloud traffic to the HA host** — either a router/firewall that can NAT-redirect their outbound `TCP 8883` (pfSense, OPNsense, OpenWrt, UniFi, …), **or** the companion **Spider Farmer Hotspot** add-on (no router config). See **[Connecting the devices](Connecting%20the%20devices)**.
 - **A free listen port on the HA host, _not_ `8883`.** The Mosquitto/MQTT broker add-on already binds `8883`, so the proxy uses a different port (e.g. `8000`). Your redirect (or the hotspot) forwards the devices' `8883` traffic to that port — the devices still dial `8883`; only the HA-side listener differs.
 

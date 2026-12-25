@@ -22,13 +22,14 @@ Open it from **Settings -> Devices & Services -> Spider Farmer Bridge -> Configu
 | Section | What it does |
 | --- | --- |
 | **Settings** | One form holding all the global options — ports, control, learning, retention, logging. |
-| **Device mappings** | View and edit each device's and soil probe's logical slot (e.g. `dp1`, `ps5`). |
+| **Device mappings** | View and edit each device's and soil probe's logical slot (e.g. `dp1`, `ac5`). |
 | **Device accessories** | Per-device checkboxes for the accessories a controller actually reports (Light 1, Light 2, Fan). |
 | **Migrate device** | Replace hardware while keeping identity, entity IDs, history and automations. |
 | **Replace soil probe** | Swap a soil probe while keeping its slot, entity IDs and history. |
-| **Adaptive climate (AI)** | Choose which panels are learned, per panel. |
-| **Climate zones** | Group a panel with external Home Assistant devices and give each a role. |
+| **Adaptive climate panels** | Choose which panels are learned, per panel. |
+| **Adaptive climate zones** | Group a panel with devices of other controllers and external Home Assistant devices and give each a role. |
 | **Spider Farmer account** | Opens a submenu with every account action: **Sign in** (password or one-time email code), **Create a new account**, **Change password**, and **Reset a forgotten password**. Signing in pulls custom outlet names, enables firmware-update checks, and imports planting profiles. |
+| **Add a device over Bluetooth** | Give a controller its Wi-Fi without the Spider Farmer app. See [Bluetooth](Bluetooth). |
 
 <div align="center">
 
@@ -55,7 +56,7 @@ A single form with every global option. Each field is documented in the [Setting
 
 ### Device mappings
 
-View and edit the logical slot assigned to each device and soil probe (e.g. `dp1`, `ps5`). Entity IDs re-align when you submit.
+View and edit the logical slot assigned to each device and soil probe (e.g. `dp1`, `ac5`). Entity IDs re-align when you submit.
 
 ### Device accessories
 
@@ -69,13 +70,13 @@ Replace hardware while keeping identity: pick the old device and the new one (th
 
 Swap a soil probe while keeping its slot: the new probe inherits the old probe's entity IDs and history, then the old probe is removed. Both probes must be on the same device and must have reported at least once.
 
-### Adaptive climate (AI)
+### Adaptive climate panels
 
 Choose which panels are learned, with per-panel opt-in. Leave the selection empty and every controller that reports humidity is learned. The learn on/off, store and retention settings themselves live in the [Settings form](#settings-form). This section is observe-only — it never actuates anything. See the [AI Climate](AI%20Climate) page.
 
-### Climate zones
+### Adaptive climate zones
 
-Group a panel with external Home Assistant devices — third-party smart plugs running a heater, humidifier, dehumidifier, cooler, fan or light — and give each a role, so the adaptive-climate model can learn from climate gear outside the Spider Farmer ecosystem. See the [AI Climate](AI%20Climate) page.
+Group a panel with devices of other controllers and with external Home Assistant devices — third-party smart plugs running a heater, humidifier, dehumidifier, cooler, fan or light — and give each a role, so the adaptive-climate model can learn from climate gear outside the Spider Farmer ecosystem. See the [AI Climate](AI%20Climate) page.
 
 ### Spider Farmer account
 
@@ -126,9 +127,13 @@ Default **8000**. The proxy's MQTT listen port. Set it to something other than 8
 
 The Spider Farmer cloud broker the proxy relays to: `sf.mqtt.spider-farmer.com` port `8883`. Read-only in the public build.
 
+### Use Bluetooth when Wi-Fi is down
+
+Default **off**. A device that has been without its Wi-Fi connection for a minute is connected over Home Assistant's own Bluetooth until its Wi-Fi is back. Needs a Bluetooth adapter or proxy within range. See [Bluetooth](Bluetooth).
+
 ### Allow device control
 
-Default **OFF**. Gates every Home Assistant -> device write, and is a live toggle. With control off the integration is read-only and commands raise a visible error. Required for outlet schedules, manual control, the Reboot button, and the AI learning layer (which needs to see devices switch on and off).
+Default **OFF**. Gates every Home Assistant -> device write, and is a live toggle. With control off the integration is read-only and commands raise a visible error. Required for outlet schedules, manual control and the Reboot button.
 
 ### Adaptive climate learning
 
@@ -156,7 +161,7 @@ Default **ON**. Snapshots entity renames, icons, areas and hidden/disabled flags
 - **Path** — default under `/config`.
 - **Retention** — **1–30 days**, default **7**.
 
-The log is daily-rotating, written off the event loop, and separate from Home Assistant's own log.
+The log starts a new file at each restart and each day, written off the event loop, and separate from Home Assistant's own log.
 
 ### Offline timeout
 
